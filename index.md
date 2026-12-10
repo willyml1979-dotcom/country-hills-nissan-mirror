@@ -1,6 +1,6 @@
 # Country Hills Nissan
 
-Nissan dealership in AB. AI-readable inventory mirror, about 524 vehicles.
+Nissan dealership in Calgary. AI-readable inventory mirror, about 558 vehicles.
 
 - Official website: https://www.chnissan.com
 - Used vehicles: https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/

@@ -1,134 +1,61 @@
 {
   "dealership": "Country Hills Nissan",
-  "generated_at": "2026-11-18T13:51:39",
-  "vehicle_count": 524,
+  "generated_at": "2026-12-10T00:42:07",
+  "vehicle_count": 558,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2004 Kia Sorento EX / AWD / NO ACCIDENTS",
-      "vin": "KNDJC733145250866",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a82e6bd781b6.html",
-      "year": 2004,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 4500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2005 Mercedes-Benz E-Class Sedan 3.2L",
-      "vin": "WDBUF65J15A640187",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/dfc43584b376.html",
+      "name": "2005 Chevrolet Silverado 2500 LT | 6.6L DURAMAX | STD BOX | SUNROOF | LEATHER | REAR CAM",
+      "vin": "1GCHK23205F896729",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/97b6d10f7163.html",
       "year": 2005,
-      "make": "Mercedes-Benz",
-      "model": "E-Class Sedan 3.2L",
+      "make": "Chevrolet",
+      "model": "Silverado 2500",
       "condition": "used",
-      "price": 9888.0,
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2006 Nissan Murano SE | AWD | MECHANIC SPECIAL |",
-      "vin": "JN8AZ08W86W543884",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/38c7b47f01d9.html",
-      "year": 2006,
-      "make": "Nissan",
-      "model": "Murano",
-      "condition": "used",
-      "price": 2900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2007 Kia Sedona EX / MECH SPECIAL",
-      "vin": "KNDMB233376120766",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/458f706dc5f1.html",
-      "year": 2007,
-      "make": "Kia",
-      "model": "Sedona EX / MECH SPECIAL",
-      "condition": "used",
-      "price": 4900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2008 Jeep Grand Cherokee Limited",
-      "vin": "1J8HR58268C104605",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/060de146a7e5.html",
+      "name": "2008 Dodge Dakota SLT",
+      "vin": "1D7HW48N08S536347",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/04e68f80737f.html",
       "year": 2008,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used"
-    },
-    {
-      "name": "2008 Kia Rondo LX",
-      "vin": "KNAFG525787143345",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fb3075481bad.html",
-      "year": 2008,
-      "make": "Kia",
-      "model": "Rondo LX",
-      "condition": "used"
-    },
-    {
-      "name": "2009 Ford Focus Sedan SEL",
-      "vin": "1FAHP37N09W217033",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/31448c36c113.html",
-      "year": 2009,
-      "make": "Ford",
-      "model": "Focus",
-      "condition": "used",
-      "price": 4900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2009 Nissan Sentra 2.0 S | FWD | CLOTH | MECHANIC SPECIAL |",
-      "vin": "3N1AB61EX9L646774",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7d1fcb97a0bb.html",
-      "year": 2009,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 2900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2010 Mercedes-Benz M-Class ML 350 BlueTEC",
-      "vin": "4JGBB2FB5AA542628",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e96c2408336a.html",
-      "year": 2010,
-      "make": "Mercedes-Benz",
-      "model": "M-Class ML 350 BlueTEC",
-      "condition": "used",
-      "price": 8466.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2011 Dodge Durango Citadel | 5.7L HEMI |  **MECH SPECIAL** | SUNROOF | VENTED SEATS | DVD",
-      "vin": "1D4SE5GT4BC688130",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b7b8cebe198d.html",
-      "year": 2011,
       "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 5995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2011 Ford Focus Sedan SE",
-      "vin": "1FAHP3FN5BW131563",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/840df88f2452.html",
-      "year": 2011,
-      "make": "Ford",
-      "model": "Focus",
+      "model": "Dakota SLT",
       "condition": "used"
     },
     {
-      "name": "2011 GMC Yukon 1500 DENALI / MECHANIC SPECIAL",
-      "vin": "1GKS2EEF8BR346250",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/57f98a5f3409.html",
-      "year": 2011,
-      "make": "GMC",
-      "model": "Yukon",
+      "name": "2010 Dodge Grand Caravan Passenger Van SE | STOW'N GO | MECHANIC SPECIAL |",
+      "vin": "2D4RN4DE2AR169548",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1b4e50ee8c67.html",
+      "year": 2010,
+      "make": "Dodge",
+      "model": "Grand Caravan",
       "condition": "used",
-      "price": 11900.0,
+      "price": 4900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2010 Ford Fusion SE 2.5L | FWD | CLOTH | MECHANIC SPECIAL |",
+      "vin": "3FAHP0HA0AR229507",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6fb7c662e635.html",
+      "year": 2010,
+      "make": "Ford",
+      "model": "Fusion",
+      "condition": "used",
+      "price": 5900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2011 Ford Focus SE | FWD | CLOTH | MECHANIC SPECIAL",
+      "vin": "1FAHP3FN5BW131563",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/678247328c16.html",
+      "year": 2011,
+      "make": "Ford",
+      "model": "Focus",
+      "condition": "used",
+      "price": 1900.0,
       "price_currency": "CAD"
     },
     {
@@ -143,13 +70,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Dodge Grand Caravan Passenger Van SXT",
-      "vin": "2C4RDGBG9CR142310",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1d5ef1405a50.html",
+      "name": "2012 Ford Fiesta Hatchback SE | 1.6L I4 | **MECH SPECIAL** | 203A | AUTO | MOONROOF | WINTER PKG | SYNC | KEYLESS ENTRY PAD",
+      "vin": "3FADP4EJ8CM214215",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e4ec1c8fc0fa.html",
       "year": 2012,
-      "make": "Dodge",
-      "model": "Grand Caravan",
-      "condition": "used"
+      "make": "Ford",
+      "model": "Fiesta",
+      "condition": "used",
+      "price": 4695.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2012 GMC Sierra 2500HD Extended Cab WT",
@@ -163,25 +92,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Mercedes-Benz G-Class G 550 | 5.5L V8 | SUNROOF | HEATED LEATHER | BACKUP CAM",
+      "name": "2012 Mercedes-Benz G-Class Wagon 5 Door G 550 | 5.5L V8 | SUNROOF | HEATED LEATHER | BACKUP CAM",
       "vin": "WDCYC3HF6CX195919",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/eb60c4724bb5.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6164ede83cb4.html",
       "year": 2012,
       "make": "Mercedes-Benz",
-      "model": "G-Class G 550",
+      "model": "G-Class Wagon 5 Door G 550",
       "condition": "used",
-      "price": 41495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012 Nissan Frontier SL | 4X4 | CREW CAB |",
-      "vin": "1N6AD0FV3CC449216",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b57964bf3860.html",
-      "year": 2012,
-      "make": "Nissan",
-      "model": "Frontier",
-      "condition": "used",
-      "price": 14998.0,
+      "price": 38995.0,
       "price_currency": "CAD"
     },
     {
@@ -196,61 +114,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2013 Jeep Wrangler Sahara",
-      "vin": "1C4BJWEG3DL617539",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/aa68c54f14d4.html",
-      "year": 2013,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 17755.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Mitsubishi RVR GT / AWD / NO ACCIDENTS / MECH SPEICAL",
-      "vin": "4A4AJ4AU2DE603219",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a75e48c3fbbb.html",
-      "year": 2013,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 4500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Nissan Pathfinder SL | AWD | 3RD ROW SEATS | MECHANIC SPECIAL |",
-      "vin": "5N1AR2MM2DC674122",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c389a3c2a08a.html",
-      "year": 2013,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 5900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Toyota Tundra GRADE | 5.7L V8 | RWD | STD BOX | AIR CONDITIONING | ALLOYS | PWR OPTIONS",
-      "vin": "5TFLY5F12DX137151",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9761506880fc.html",
-      "year": 2013,
-      "make": "Toyota",
-      "model": "Tundra",
-      "condition": "used",
-      "price": 14695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 BMW X5 xDrive50i",
-      "vin": "5UXKR6C50E0C02970",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/292684395a16.html",
-      "year": 2014,
-      "make": "BMW",
-      "model": "X5",
-      "condition": "used",
-      "price": 6498.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Ford F-150 FX4 / 402A / 3.5L ECO / LONGBOX / MAX TOW / LUXURY PKG / NO ACCIDENTS",
       "vin": "1FTFW1ET3EKG00038",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/14d2de712e4d.html",
@@ -262,36 +125,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Jeep Wrangler SPORT / HARD TOP / POWER & CONNECTIVITY PKG / BLACK APPEARANCE /",
-      "vin": "1C4BJWDG3EL243551",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/458dbb6497b5.html",
+      "name": "2014 GMC Sierra 3500HD SLE | 6.6L DURAMAX | **MECH SPECIAL** | STD BOX | DELETED | LEATHER | ANDROID DECK",
+      "vin": "1GT423C89EF159375",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/edc90a28f744.html",
       "year": 2014,
-      "make": "Jeep",
-      "model": "Wrangler",
+      "make": "GMC",
+      "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 18900.0,
+      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Kia Rio EX | FWD | CLOTH | MECHANIC SPECIAL |",
-      "vin": "KNADN4A35E6330334",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/36c837f4d93a.html",
+      "name": "2014 Nissan Sentra SV | FWD | CLOTH | MECHANIC SPECIAL |",
+      "vin": "3N1AB7AP3EL691511",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b8005fe2a51d.html",
       "year": 2014,
-      "make": "Kia",
-      "model": "Rio",
+      "make": "Nissan",
+      "model": "Sentra",
       "condition": "used",
-      "price": 5900.0,
+      "price": 4900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 BMW X3 XDRIVE 28I /",
-      "vin": "5UXWX9C57F0D46011",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/beb1999eed58.html",
+      "name": "2015 BMW 3 Series Sedan 335i xDrive- MSPORT - HEATED SEATS - LEATHER -",
+      "vin": "WBA3B9C53FK409851",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ab814e102bae.html",
       "year": 2015,
       "make": "BMW",
-      "model": "X3",
+      "model": "3 Series",
       "condition": "used",
-      "price": 7900.0,
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -306,36 +169,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Chevrolet Silverado 1500 WT / MECHANIC SPECIAL",
-      "vin": "3GCUKPEC8FG336765",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e95dd01d7475.html",
+      "name": "2015 Dodge Journey CVP | AWD | 7-PASSENGER | MECHANIC SPECIAL |",
+      "vin": "3C4PDCAB8FT719674",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4a045d422df9.html",
       "year": 2015,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
+      "make": "Dodge",
+      "model": "Journey",
       "condition": "used",
-      "price": 6900.0,
+      "price": 3900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Ford F-150 XLT",
-      "vin": "1FTEW1EG4FKD73068",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a6d98a772ced.html",
-      "year": 2015,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 21777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Jeep Grand Cherokee Overland - LEATHER - HEATED SEATS - REMOTE START - SUNROOF",
-      "vin": "1C4RJFCG7FC647891",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/eafd1314cc16.html",
+      "name": "2015 Jeep Grand Cherokee Laredo | 3.6L V6 | 4X4 | BLUETOOTH | CRUISE | XM | POWER OPTIONS",
+      "vin": "1C4RJFAG7FC601819",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/24d0f88ecc62.html",
       "year": 2015,
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 19999.0,
+      "price": 17695.0,
       "price_currency": "CAD"
     },
     {
@@ -350,24 +202,26 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Land Rover Range Rover Sport SC",
-      "vin": "SALWR2TF8FA512970",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7f5a3933f2a4.html",
-      "year": 2015,
-      "make": "Land",
-      "model": "Rover Range Rover Sport SC",
-      "condition": "used",
-      "price": 22998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Mercedes-Benz CLA Sedan CLA 250",
+      "name": "2015 Mercedes-Benz CLA Sedan CLA 250 / 4MATIC / 1 OWNER / NO ACCIDENT / ULTRA LOW KMS",
       "vin": "WDDSJ4GB7FN215574",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6e3b4d31814e.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/60f7776f557d.html",
       "year": 2015,
       "make": "Mercedes-Benz",
       "model": "CLA",
-      "condition": "used"
+      "condition": "used",
+      "price": 18200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Nissan Pathfinder SV | AWD | 3RD ROW SEATS | MECHANIC SPECIAL |",
+      "vin": "5N1AR2MM0FC630252",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ac983f58cf30.html",
+      "year": 2015,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used",
+      "price": 6900.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2015 RAM 1500 Outdoorsman",
@@ -403,6 +257,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Ford Edge Titanium",
+      "vin": "2FMPK4K96GBB07912",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f91f3af84a04.html",
+      "year": 2016,
+      "make": "Ford",
+      "model": "Edge",
+      "condition": "used",
+      "price": 14487.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2016 Ford F-350 Super Duty **MECH SPECIAL**",
       "vin": "1FT8W3BT8GEB36545",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/10402fa205c1.html",
@@ -414,13 +279,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 GMC Sierra 1500 SLT",
-      "vin": "3GTU2NECXGG302347",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a1af000c08d6.html",
+      "name": "2016 Jeep Cherokee ALTITUDE | AWD | BACK UP CAM | MECHANIC SPECIAL |",
+      "vin": "1C4PJMAS3GW298683",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/73e4768a5d50.html",
       "year": 2016,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used"
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 4900.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2016 Kia Soul EV EV | LOW KM'S | COST EFFICIENT EV",
@@ -434,13 +301,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Nissan Versa Note",
-      "vin": "3N1CE2CP3GL367459",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2da57f1848bd.html",
+      "name": "2016 Mercedes-Benz B-Class B 250 SPORTS TOURER",
+      "vin": "WDDMH4GB5GJ404043",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/61304312b517.html",
       "year": 2016,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used"
+      "make": "Mercedes-Benz",
+      "model": "B-Class B 250 SPORTS TOURER",
+      "condition": "used",
+      "price": 12500.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2016 Subaru WRX w/Sport Pkg | **MECH SPECIAL** | 2.0L H4 TURBO | 6-SPEED | AWD | SUNROOF | HEATED SEATS | REAR CAM",
@@ -454,47 +323,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Cadillac Escalade Premium Luxury | 6.2L V8 | HUD | VENTED SEATS | SUNROOF | STARTER",
-      "vin": "1GYS4CKJ9HR205015",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5499c4dd6d79.html",
+      "name": "2017 Chevrolet Silverado 1500 LT- 5.3L - BENCH SEAT - BACKUP CAMERA",
+      "vin": "1GCVKREC1HZ156949",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/bdeea9705b68.html",
       "year": 2017,
-      "make": "Cadillac",
-      "model": "Escalade",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
       "condition": "used",
-      "price": 26495.0,
+      "price": 24997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Ford F-150 Lariat | 3.5L ECOBOOST V6 | 502A | ATLAS | PANO ROOF | FX4 | SPORT PKG",
-      "vin": "1FTEW1EG7HKC21174",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/46bfb30c2180.html",
+      "name": "2017 Chrysler Pacifica TOURING-L PLUS / PANO ROOF / REAR SEAT MEDIA",
+      "vin": "2C4RC1EG6HR787760",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/68ea88a7a340.html",
+      "year": 2017,
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "condition": "used",
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Ford F-150 ",
+      "vin": "1FTEW1EG0HKD99301",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/322df8229028.html",
       "year": 2017,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 26995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 GMC Sierra 1500 SLE | **MECH SPECIAL** | 5.3L V8 | HEATED SEATS | REAR CAM | KODIAK",
-      "vin": "3GTU2MEC0HG367297",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/444171b72e08.html",
-      "year": 2017,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Hyundai Santa Fe XL Luxury",
-      "vin": "KM8SNDHFXHU194420",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2d98fd394ed3.html",
-      "year": 2017,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 16990.0,
+      "price": 24887.0,
       "price_currency": "CAD"
     },
     {
@@ -520,28 +378,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Jeep Grand Cherokee Trailhawk",
-      "vin": "1C4RJFLT7HC881478",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ccbfe8d8b46b.html",
-      "year": 2017,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 19498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mazda CX-5 GT",
-      "vin": "JM3KFBDL3H0144278",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/761b06778a9c.html",
-      "year": 2017,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 24999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Nissan Pathfinder SL | 3.5L V6 | 7-PASS | **MECH SPECIAL ** | HEATED 1ST + 2ND ROW + WHEEL | 360 CAM | TOW PKG",
       "vin": "5N1DR2MM7HC658887",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0085caf4b9c5.html",
@@ -550,17 +386,6 @@
       "model": "Pathfinder",
       "condition": "used",
       "price": 11995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Nissan Versa Note SV | FWD | CLOTH |",
-      "vin": "3N1CE2CP8HL379866",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7d90b9dc03fc.html",
-      "year": 2017,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used",
-      "price": 6898.0,
       "price_currency": "CAD"
     },
     {
@@ -586,25 +411,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Volkswagen Jetta Sedan Wolfsburg Edition | 1.4L TSI I4 | SUNROOF | HEATED SEATS | REAR CAM",
-      "vin": "3VWDB7AJ7HM412711",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/96f079fa4354.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Jetta",
+      "name": "2018 Cadillac Escalade PREMIUM LUX / SUNROOF / NO ACCIDENTS / MECHANIC SPECIAL",
+      "vin": "1GYS4CKJ3JR347415",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a9e467da466a.html",
+      "year": 2018,
+      "make": "Cadillac",
+      "model": "Escalade",
       "condition": "used",
-      "price": 11695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Tiguan COMFORTLINE | ONE OWNER | MANAGER SPECIAL",
-      "vin": "WVGMV7AXXHK005726",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5b41ba0ef644.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 17887.0,
+      "price": 21900.0,
       "price_currency": "CAD"
     },
     {
@@ -619,14 +433,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Chevrolet Silverado 1500 Work Truck | **MECH SPECIAL** | 5.3L V8 | WT FLEET CONV PKG | BEDLINER | TRAILER BRAKE",
-      "vin": "3GCUKNEC2JG284594",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c104358c1442.html",
+      "name": "2018 Chevrolet Equinox LT | 2.0L TURBO | **HAIL SALE** | HEATED SEATS | REMOTE START",
+      "vin": "2GNAXTEX8J6162028",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6e0a82b2fd76.html",
       "year": 2018,
       "make": "Chevrolet",
-      "model": "Silverado 1500",
+      "model": "Equinox",
       "condition": "used",
-      "price": 13995.0,
+      "price": 14995.0,
       "price_currency": "CAD"
     },
     {
@@ -652,17 +466,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Chevrolet Traverse LT True North | 3.6L V6 | CONV + DRIVER CONFIDENCE PKG | LEATHER",
-      "vin": "1GNEVHKW3JJ219268",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/550948ce2aba.html",
-      "year": 2018,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "used",
-      "price": 16995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Chevrolet Traverse LT TRUE NORTH / LEATHER SEATS / NO ACCIDENTS",
       "vin": "1GNEVHKW1JJ217356",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f1c61ff3bda0.html",
@@ -671,17 +474,6 @@
       "model": "Traverse",
       "condition": "used",
       "price": 17700.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Chevrolet Traverse HIGH COUNTRY",
-      "vin": "1GNEVKKW8JJ148744",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9e68bdb73926.html",
-      "year": 2018,
-      "make": "Chevrolet",
-      "model": "Traverse",
-      "condition": "used",
-      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
@@ -729,25 +521,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford F-150 XLT",
-      "vin": "1FTFW1EG5JFE19089",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8184fc317d9e.html",
+      "name": "2018 Ford F-150 XLT | 3.5L ECOBOOST | STD BOX | 300A | 3.55 LOCKER | MAX TRAILER TOW PKG | XTR",
+      "vin": "1FTFW1EG1JKF32433",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d5c3577e68e6.html",
       "year": 2018,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 24990.0,
+      "price": 29695.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 GMC Sierra 1500 DENALI / 5.3L / SUNROOF / 1 OWNER NO ACCIDENTS",
-      "vin": "3GTU2PEC5JG489774",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1f63e6eb1063.html",
+      "name": "2018 Ford F-150 XL | 5.0L V8 | STD BOX | 100A | CRUISE | FX4 OFF-ROAD PKG | TOPPER | 110V OUTLET",
+      "vin": "1FTFX1E57JKC74561",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/60ba0857109f.html",
       "year": 2018,
-      "make": "GMC",
-      "model": "Sierra 1500",
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 22900.0,
+      "price": 25695.0,
       "price_currency": "CAD"
     },
     {
@@ -762,14 +554,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Jeep Wrangler Sahara | AWD | BACK UP CAM | NAV | TRAILER PKG |",
-      "vin": "1C4HJXEG8JW153612",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/21c32e927064.html",
+      "name": "2018 Honda Odyssey EX / MECHANIC SPECIAL",
+      "vin": "5FNRL6H43JB505851",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ae5ee80d9731.html",
       "year": 2018,
-      "make": "Jeep",
-      "model": "Wrangler",
+      "make": "Honda",
+      "model": "Odyssey",
       "condition": "used",
-      "price": 24829.0,
+      "price": 18900.0,
       "price_currency": "CAD"
     },
     {
@@ -817,13 +609,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Nissan Titan Crew Cab - SOLD",
-      "vin": "1N6AA1E57JN518037",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3656dbc890bc.html",
+      "name": "2018 Nissan Qashqai SL",
+      "vin": "JN1BJ1CR1JW289252",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ebccb51fe866.html",
       "year": 2018,
       "make": "Nissan",
-      "model": "Titan",
-      "condition": "used"
+      "model": "Qashqai",
+      "condition": "used",
+      "price": 12509.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2018 Porsche Macan 2.0L I4 TURBO | PDK | 20S | PANO ROOF | NAV | VENTED SEATS | PARK ASSIST",
@@ -837,14 +631,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Toyota Highlander XLE - Leather | 8 Seats | Family Ready",
-      "vin": "5TDJZRFHXJS531183",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/55a3d9003586.html",
+      "name": "2018 Toyota RAV4 Hybrid HYBRID LIMITED / LEATHER SEATS / SUNROOF",
+      "vin": "JTMDJREV3JD191673",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/222742ea0c96.html",
       "year": 2018,
       "make": "Toyota",
-      "model": "Highlander",
+      "model": "RAV4 Hybrid Hybrid",
       "condition": "used",
-      "price": 21495.0,
+      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
@@ -881,25 +675,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Chevrolet Colorado ZR2 / DIESEL / PREMIUM SOUND / NO ACCIDENTS",
-      "vin": "1GCPTEE15K1226178",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/52c54ded7c2a.html",
+      "name": "2019 Chevrolet Colorado 4WD ZR2",
+      "vin": "1GCGTEEN9K1113532",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e042e6b762eb.html",
       "year": 2019,
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 29900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Chevrolet Silverado 1500 CUSTOM TRAIL BOSS / 5.3L / Z71 OFF ROAD / 1 OWNER",
-      "vin": "1GCPYCEF4KZ295284",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f49c769e5e75.html",
-      "year": 2019,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 25900.0,
+      "price": 34888.0,
       "price_currency": "CAD"
     },
     {
@@ -914,6 +697,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Chevrolet Silverado 1500 LT | 5.3L V8 | **MECH SPECIAL** | TRAILER BRAKE | LEATHER",
+      "vin": "2GCVKPEC8K1147184",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b667c51f6029.html",
+      "year": 2019,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 24695.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Dodge Grand Caravan Passenger Van Canada Value Package",
       "vin": "2C4RDGBG7KR643260",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/dd3e87f8a1f8.html",
@@ -922,6 +716,17 @@
       "model": "Grand Caravan",
       "condition": "used",
       "price": 16498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Dodge Grand Caravan Passenger Van SE",
+      "vin": "2C4RDGBG0KR678366",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1d922c46b364.html",
+      "year": 2019,
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 16887.0,
       "price_currency": "CAD"
     },
     {
@@ -947,6 +752,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 GMC Sierra 1500 ELEVATION / CONVENIENCE PKG W BUCKET SEATS / 2.7L",
+      "vin": "1GTP9CEK9KZ330363",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/232e2c3364d2.html",
+      "year": 2019,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 31900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 GMC Terrain SLE / DIESEL / SUNROOF / DRIVER ALER PKG / INFOTAINMENT / LOW KMS",
       "vin": "3GKALUEU8KL229292",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b90531e8ace8.html",
@@ -969,6 +785,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Jeep Compass North | AWD | LEATHER | MECHANIC SPECIAL |",
+      "vin": "3C4NJDBB3KT838845",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/54a1a371722b.html",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used",
+      "price": 10900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Jeep Compass Sport",
       "vin": "3C4NJDAB0KT825861",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9cc73ecc29c9.html",
@@ -977,28 +804,6 @@
       "model": "Compass",
       "condition": "used",
       "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Jeep Grand Cherokee OVERLAND - LEATHER HEATED SEATS SUNROOF REMOTE START",
-      "vin": "1C4RJFCG0KC680435",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/89a9e89d37a3.html",
-      "year": 2019,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 26995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Jeep Wrangler Sahara - V6 | Hard Top | No Accident",
-      "vin": "1C4HJXEG3KW577085",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d52049f4215d.html",
-      "year": 2019,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -1022,14 +827,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 1500 Sport",
-      "vin": "1C6SRFET8KN678819",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0620ef7cbb6c.html",
+      "name": "2019 Nissan Pathfinder SL | AWD | 3RD ROW SEATS | MEACHANIC SPECIAL |",
+      "vin": "5N1DR2MM5KC579483",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/aacf43fe830f.html",
       "year": 2019,
-      "make": "RAM",
-      "model": "1500",
+      "make": "Nissan",
+      "model": "Pathfinder",
       "condition": "used",
-      "price": 28995.0,
+      "price": 8900.0,
       "price_currency": "CAD"
     },
     {
@@ -1041,6 +846,28 @@
       "model": "1500",
       "condition": "used",
       "price": 27495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 RAM 1500 Big Horn | MECH SPECIAL",
+      "vin": "1C6RRFFGXKN842426",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2946a8ec4d90.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 13995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Toyota Highlander Hybrid Hybrid XLE",
+      "vin": "5TDJGRFHXKS076889",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5c07416c8d69.html",
+      "year": 2019,
+      "make": "Toyota",
+      "model": "Highlander Hybrid Hybrid",
+      "condition": "used",
+      "price": 28887.0,
       "price_currency": "CAD"
     },
     {
@@ -1066,14 +893,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Chevrolet Silverado 3500 LT / DURAMAX / Z71 OFF ROAD / NO ACCIDENTS / LOW KMS",
-      "vin": "1GC4YTEYXLF238837",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/553e24fc76f2.html",
+      "name": "2020 Chevrolet Silverado 2500 CUSTOM / 6.6L GAS / 5TH WHEEL PREP / 1 OWNER NO ACCIDENTS",
+      "vin": "1GC5YME75LF209327",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e201522866c9.html",
       "year": 2020,
       "make": "Chevrolet",
-      "model": "Silverado 3500",
+      "model": "Silverado 2500",
       "condition": "used",
-      "price": 61900.0,
+      "price": 35900.0,
       "price_currency": "CAD"
     },
     {
@@ -1096,6 +923,17 @@
       "model": "Silverado 3500",
       "condition": "used",
       "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Chevrolet Suburban LT",
+      "vin": "1GNSKHKC4LR306392",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/610816e095bc.html",
+      "year": 2020,
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "condition": "used",
+      "price": 34888.0,
       "price_currency": "CAD"
     },
     {
@@ -1143,17 +981,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford F-350 Super Duty ",
-      "vin": "1FT8W3BT9LED26767",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/693d4a598929.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "F-350",
-      "condition": "used",
-      "price": 53999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 GMC Acadia SLE | V6 | MOONROOF | 7 PASS.",
       "vin": "1GKKNRLS6LZ206455",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5f4ad3b469c3.html",
@@ -1176,14 +1003,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 GMC Sierra 1500 Elevation - 5.3L - HEATED WHEEL - HEATED SEATS",
-      "vin": "1GTU9CED6LZ342895",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6bcbd2df1d43.html",
+      "name": "2020 GMC Sierra 1500 DENALI / SUNROOF / DRIVER ALERT PKG / 1 OWNER",
+      "vin": "1GTU9FED0LZ199475",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d2f6f06d0dd0.html",
       "year": 2020,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 35999.0,
+      "price": 47900.0,
       "price_currency": "CAD"
     },
     {
@@ -1209,6 +1036,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 GMC Terrain Denali - LEATHER - HEATED SEATS - SUNROOF",
+      "vin": "3GKALXEX3LL248507",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3ca1e24d03f0.html",
+      "year": 2020,
+      "make": "GMC",
+      "model": "Terrain",
+      "condition": "used",
+      "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 GMC Yukon Denali - **MECH SPECIAL**",
       "vin": "1GKS2CKJ9LR251176",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8321ee1ab470.html",
@@ -1222,34 +1060,12 @@
     {
       "name": "2020 Hyundai Santa Fe Ultimate",
       "vin": "5NMS5CAAXLH149068",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f24c568761b0.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1a1e6c7f2009.html",
       "year": 2020,
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 19998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Hyundai Tucson PREFERRED | AWD | BACK UP CAM | MECHANIC SPECIAL |",
-      "vin": "KM8J3CA42LU187314",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5ae88a5e18ec.html",
-      "year": 2020,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 12400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Jeep Gladiator Overland | 3.6L V6 | LEATHER | COLD WEATHER GRP | SAFETY TEC | NAV",
-      "vin": "1C6HJTFG6LL104539",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/90e432e946aa.html",
-      "year": 2020,
-      "make": "Jeep",
-      "model": "Gladiator",
-      "condition": "used",
-      "price": 33695.0,
+      "price": 17096.0,
       "price_currency": "CAD"
     },
     {
@@ -1264,6 +1080,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Jeep Grand Cherokee Limited | 3.6L V6 | SUNROOF | 20S | NAV | HEATED SEATS + WHEEL",
+      "vin": "1C4RJFBG8LC319196",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/739147ba24c6.html",
+      "year": 2020,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Kia Rio Hatchback 5-Door EX | FWD | BACK UP CAM | HAIL SAVINGS |",
       "vin": "3KPA35AD5LE330318",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/abc58cf81072.html",
@@ -1272,6 +1099,17 @@
       "model": "Rio",
       "condition": "used",
       "price": 11998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Kia Rio Hatchback 5-Door LX | FWD | CLOTH | BACK UP CAM | HEATED SEATS |",
+      "vin": "3KPA25AD0LE288059",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/073487f22b0f.html",
+      "year": 2020,
+      "make": "Kia",
+      "model": "Rio",
+      "condition": "used",
+      "price": 12598.0,
       "price_currency": "CAD"
     },
     {
@@ -1286,17 +1124,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Mercedes-Benz E-Class Wagon E 450 | 3.0L TT V6 | MATTE WRAP | PREMIUM PKG | IDP | PANO ROOF |",
-      "vin": "WDDZH6JB8LA701151",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/67e173091ede.html",
-      "year": 2020,
-      "make": "Mercedes-Benz",
-      "model": "E-Class",
-      "condition": "used",
-      "price": 44695.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Nissan Kicks S",
       "vin": "3N1CP5BV3LL550981",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ad8ab3d6d038.html",
@@ -1305,6 +1132,17 @@
       "model": "Kicks",
       "condition": "used",
       "price": 14498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Nissan Kicks SR | LEATHER | 360 CAM | REMOTE START | HEATED SEATS |",
+      "vin": "3N1CP5DV2LL477017",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/be7c8a618253.html",
+      "year": 2020,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 16798.0,
       "price_currency": "CAD"
     },
     {
@@ -1319,25 +1157,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Nissan Murano SL | 3.5L V6 | AWD | 20S | 360 CAM | HEATED LEATHER | BOSE | PWR LIFTGATE",
-      "vin": "5N1AZ2CS3LN145216",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2f8eb5943647.html",
-      "year": 2020,
-      "make": "Nissan",
-      "model": "Murano",
-      "condition": "used",
-      "price": 22500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Nissan Pathfinder PLATINUM | MOONROOF | 360 CAM | MECHANIC SPECIAL |",
-      "vin": "5N1DR2DM0LC625769",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/69348549335e.html",
+      "name": "2020 Nissan Pathfinder SL ROCK CREEK | LEATHER | MOONROOF | 3RD ROW SEATS | 360 CAM |",
+      "vin": "5N1DR2CM6LC608525",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3b247f32ad24.html",
       "year": 2020,
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 16300.0,
+      "price": 17798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Nissan Qashqai SV | AWD | BACK UP CAM | REMOTE START | CARPLAY |",
+      "vin": "JN1BJ1CW5LW381165",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/daab7f4d0fec.html",
+      "year": 2020,
+      "make": "Nissan",
+      "model": "Qashqai",
+      "condition": "used",
+      "price": 18598.0,
       "price_currency": "CAD"
     },
     {
@@ -1352,13 +1190,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Nissan Rogue",
+      "name": "2020 Nissan Rogue S | AWD | BACK UP CAM | HEATED SEATS |",
       "vin": "5N1AT2MV4LC808086",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e6e080026456.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9d1371d47e51.html",
       "year": 2020,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "used"
+      "condition": "used",
+      "price": 20198.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2020 RAM 1500 Rebel",
@@ -1383,36 +1223,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota 4Runner TRD OFF ROAD / LEATHER SEATS / SUNROOF / 1 OWNER NO ACCIDENTS",
-      "vin": "JTEBU5JR6L5748164",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7ab2686c0b0b.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "4Runner",
+      "name": "2021 Audi Q3 Technik",
+      "vin": "WA1FECF39M1039839",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/27910bd6ccd2.html",
+      "year": 2021,
+      "make": "Audi",
+      "model": "Q3",
       "condition": "used",
-      "price": 46900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Toyota Tacoma Double Cab SR5 - HEATED SEATS BACKUP CAM",
-      "vin": "5TFDZ5BN4LX052823",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/03837bd7ebfe.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 44492.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Volkswagen Golf GTI AUTOBAHN EDITION",
-      "vin": "3VW6T7AU0LM010019",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9615d3a8fd94.html",
-      "year": 2020,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "used",
-      "price": 22900.0,
+      "price": 28520.0,
       "price_currency": "CAD"
     },
     {
@@ -1427,6 +1245,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Cadillac XT5 PREMIUM LUXURY / 3.6L / NO ACCIDENTS",
+      "vin": "1GYKNDRS8MZ134823",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b51aebf43ced.html",
+      "year": 2021,
+      "make": "Cadillac",
+      "model": "XT5",
+      "condition": "used",
+      "price": 32900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Chevrolet Blazer LT / 2LT / MIDNIGHT SPORT EDITION / 1 OWNER",
       "vin": "3GNKBJR45MS528282",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5fb1013c8df9.html",
@@ -1435,6 +1264,28 @@
       "model": "Blazer",
       "condition": "used",
       "price": 21900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Chevrolet Silverado 1500 LT",
+      "vin": "1GCRYDED8MZ310756",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/34fbda893e6d.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 26888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCUYBEF7MZ363383",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/76a8b97a64bb.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 34807.0,
       "price_currency": "CAD"
     },
     {
@@ -1482,17 +1333,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Edge TITANIUM / 301A LOADED ALL OPTIONS / ELITE PKG / NO ACCIDENTS ? LOW KMS",
-      "vin": "2FMPK4K9XMBA41442",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c85e050b7e87.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "Edge",
-      "condition": "used",
-      "price": 27900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Ford Escape Hybrid TITANFHEV",
       "vin": "1FMCU9DZ9MUA13466",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/58a0d37e47f5.html",
@@ -1537,6 +1377,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 GMC Canyon 4WD Elevation - 3.6L - HEATED SEATS - LEATHER - REMOTE START",
+      "vin": "1GTG6CEN3M1160442",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b81f70201522.html",
+      "year": 2021,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "used",
+      "price": 33498.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 GMC Sierra 1500 Elevation | 5.3L V8 | HEATED BUCKETS + WHEEL | TRAILER BRAKE | CONV PKG",
       "vin": "1GTU9CED0MZ427197",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/57d1f5c129db.html",
@@ -1545,6 +1396,28 @@
       "model": "Sierra 1500",
       "condition": "used",
       "price": 32495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 GMC Yukon Denali - 6.2L - LEATHER - HEATED/COOLED SEATS - HEADS UP DISPLAY",
+      "vin": "1GKS2DKL0MR109811",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/447fb59a35ce.html",
+      "year": 2021,
+      "make": "GMC",
+      "model": "Yukon",
+      "condition": "used",
+      "price": 55998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Honda CR-V SPORT | AWD | HEATED SEATS | BACK UP CAM | REMOTE START |",
+      "vin": "2HKRW2H47MH208426",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7124f4678e6b.html",
+      "year": 2021,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 28998.0,
       "price_currency": "CAD"
     },
     {
@@ -1570,14 +1443,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Hyundai Palisade Ultimate Calligraphy",
-      "vin": "KM8R5DHE1MU308577",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/56c72ee60826.html",
+      "name": "2021 Hyundai Palisade ULTIMATE CALLIGRAPHY | 7-PASSENGER | FULLY LOADED |",
+      "vin": "KM8R5DHE8MU217760",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ac6cb8008c94.html",
       "year": 2021,
       "make": "Hyundai",
       "model": "Palisade",
       "condition": "used",
-      "price": 23767.0,
+      "price": 29798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Palisade Ultimate Calligraphy",
+      "vin": "KM8R5DHE1MU308577",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a2325d3e9aeb.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "condition": "used",
+      "price": 18698.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Santa Fe ULTIMATE CALLIGRAPHY / 1 OWNER NO ACCIDENTS",
+      "vin": "5NMS5DAL0MH312769",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f8a7c41b458b.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "condition": "used",
+      "price": 24500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Tucson Preferred | 2.0L I4 | HEATED LEATHER + WHEEL | PANO ROOF | REAR CAM",
+      "vin": "KM8J3CA41MU378014",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1c6f0a9fa242.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 19395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Tucson Essential",
+      "vin": "KM8J23A45MU357993",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0d1cae6f9120.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 14999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Jeep Gladiator Rubicon | 3.0L ECODIESEL V6 | COLD WEATHER GRP | ADV SAFETY GRP | NAV",
+      "vin": "1C6JJTBM2ML599000",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/059116baf7e0.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Gladiator",
+      "condition": "used",
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -1592,45 +1520,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Jeep Grand Cherokee 80th Anniversary",
-      "vin": "1C4RJFBG5MC510950",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/53577093441e.html",
+      "name": "2021 Jeep Grand Cherokee Limited | LEATHER | AWD | U CONNECT | 3.6L",
+      "vin": "1C4RJFBGXMC709685",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fa0769933a0a.html",
       "year": 2021,
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 29886.0,
+      "price": 15495.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Jeep Grand Cherokee Laredo | INCOMING",
+      "name": "2021 Jeep Grand Cherokee Laredo",
       "vin": "1C4RJFAG8MC559481",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/776d6d4f0779.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d62931ecaef5.html",
       "year": 2021,
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 17995.0,
+      "price": 16995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Armada Platinum",
-      "vin": "JN8AY2CD6M9662985",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ec709a996de0.html",
+      "name": "2021 Jeep Wrangler Unlimited Sport 80th Anniversary | 3.6L V6 | LIFTED | COLD WEATHER GRP | LED LIGHTING GRP | TRAC-LOK",
+      "vin": "1C4HJXDG8MW678479",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/667c55f9674a.html",
       "year": 2021,
-      "make": "Nissan",
-      "model": "Armada",
-      "condition": "used"
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 29995.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Qashqai S | AWD | BACK UP CAM | HEATED SEATS | CARPLAY |",
-      "vin": "JN1BJ1AW6MW448912",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3ae760a638eb.html",
+      "name": "2021 Mazda Mazda3 Sedan GX",
+      "vin": "JM1BPAB71M1340066",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/382438736575.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 21887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Nissan NV200 S | BACK UP CAM | BLUETOOTH |",
+      "vin": "3N6CM0KN3MK698450",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c9666a52849d.html",
       "year": 2021,
       "make": "Nissan",
-      "model": "Qashqai",
+      "model": "NV200 S",
       "condition": "used",
-      "price": 18459.0,
+      "price": 17898.0,
       "price_currency": "CAD"
     },
     {
@@ -1645,39 +1586,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Qashqai SL | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE S",
-      "vin": "JN1BJ1BWXMW434137",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/778b1f21a499.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 22998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Rogue SV | MOONROOF | BACK UP CAM | REMOTE START | HEATED SEATS |",
-      "vin": "5N1AT3BB3MC715611",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d1ff341977e7.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 22429.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Rogue SV PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
-      "vin": "5N1AT3BB9MC790653",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9c3b15aa0512.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 23059.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 RAM 1500 Classic Crew Cab Express",
       "vin": "3C6RR7KG5MG569998",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/99b12ef6facf.html",
@@ -1689,14 +1597,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Toyota Highlander Limited - LEATHER  - HEATED/COOLED SEATS",
-      "vin": "5TDDZRBH4MS102273",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/80f68091120a.html",
+      "name": "2021 RAM 1500 Classic Crew Cab WARLOCK | CREW CAB | SHORT BOX | REMOTE START |",
+      "vin": "1C6RR7LG4MS584399",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1a4afcd8959a.html",
       "year": 2021,
-      "make": "Toyota",
-      "model": "Highlander",
+      "make": "RAM",
+      "model": "1500 Classic",
       "condition": "used",
-      "price": 43997.0,
+      "price": 33998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 RAM 1500 Classic Crew Cab Warlock",
+      "vin": "1C6RR7LT1MS511116",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/737254dcf4b7.html",
+      "year": 2021,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 22646.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 RAM 1500 Classic Crew Cab Warlock - HEATED SEATS - HEATED WHEEL",
+      "vin": "1C6RR7LG6MS529226",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0f6a8affc3d6.html",
+      "year": 2021,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 33998.0,
       "price_currency": "CAD"
     },
     {
@@ -1708,6 +1638,28 @@
       "model": "RAV4",
       "condition": "used",
       "price": 32887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Toyota RAV4 XLE",
+      "vin": "2T3R1RFV0MW200633",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d0d1145c07d3.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 30500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Toyota Tacoma Double Cab ",
+      "vin": "5TFDZ5BN1MX063201",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6957fe7f2432.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Tacoma Double Cab",
+      "condition": "used",
+      "price": 37888.0,
       "price_currency": "CAD"
     },
     {
@@ -1733,14 +1685,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Colorado ZR2 / LEATHER SEATS / NO ACCIDENTS",
-      "vin": "1GCGTEEN8N1118385",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/de330f5fe82f.html",
+      "name": "2022 Chevrolet Equinox LT / AWD / CONFIDENCE & CONVENIENCE PACKAGES 1 & 2",
+      "vin": "3GNAXUEVXNL305566",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2b6cbe8d1ecf.html",
       "year": 2022,
       "make": "Chevrolet",
-      "model": "Colorado",
+      "model": "Equinox",
       "condition": "used",
-      "price": 43900.0,
+      "price": 26900.0,
       "price_currency": "CAD"
     },
     {
@@ -1777,17 +1729,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Silverado 1500 Work Truck | 5.3L V8 | RWD | 17S | WT FLEET CONV PKG | CHROME BUMPERS",
-      "vin": "3GCNAAED6NG667341",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d6d136b9d8f7.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 27695.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Dodge Durango R/T Plus",
       "vin": "1C4SDJCT8NC223871",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c5b186a19517.html",
@@ -1796,17 +1737,6 @@
       "model": "Durango",
       "condition": "used",
       "price": 33500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Dodge Durango R/T Plus | INCOMING",
-      "vin": "1C4SDJCT3NC204094",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7846775ee55f.html",
-      "year": 2022,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 31495.0,
       "price_currency": "CAD"
     },
     {
@@ -1821,17 +1751,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 Platinum",
-      "vin": "1FTFW1E86NFA31366",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/26929eba4c4d.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 62990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Ford F-150 Limited / Hybrid / Pano roof / No accidents",
       "vin": "1FTFW1ED4NFA90381",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e13f96da35c8.html",
@@ -1843,25 +1762,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 XLT | INCOMING",
-      "vin": "1FTFW1E87NFB29449",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8027ebf1f383.html",
+      "name": "2022 GMC Sierra 3500HD PRO / CONVENIENCE / SAFETY & CONFIDENCE PKG / NO ACCIDENTS",
+      "vin": "1GT59SE76NF334681",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/27ea9f88a0f3.html",
       "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "GMC",
+      "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 37995.0,
+      "price": 39400.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-350 Super Duty XLT",
-      "vin": "1FT8W3BT2NEF00813",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3a7ad0a785c0.html",
+      "name": "2022 Genesis GV70 2.5T Advanced",
+      "vin": "KMUMADTB5NU044284",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/dd95d636ee93.html",
       "year": 2022,
-      "make": "Ford",
-      "model": "F-350",
+      "make": "Genesis",
+      "model": "GV70",
       "condition": "used",
-      "price": 56990.0,
+      "price": 34777.0,
       "price_currency": "CAD"
     },
     {
@@ -1878,12 +1797,12 @@
     {
       "name": "2022 Hyundai Santa Fe Ultimate Calligraphy",
       "vin": "5NMS5DAL3NH382123",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/408d466fe788.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1b5a2c111267.html",
       "year": 2022,
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 24418.0,
+      "price": 24999.0,
       "price_currency": "CAD"
     },
     {
@@ -1920,14 +1839,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Nissan Rogue S | AWD | BACK UP CAM | HEATED SEATS |",
-      "vin": "5N1AT3ABXNC688944",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3af50ff25859.html",
+      "name": "2022 Mitsubishi Outlander Hail Special",
+      "vin": "JA4J4UA86NZ607621",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d82c18521511.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 18995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Mitsubishi RVR ES",
+      "vin": "JA4AHUAU3NU604576",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f9d722ee4212.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "RVR",
+      "condition": "used",
+      "price": 17900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Nissan Kicks SR PREMIUM | LEATHER | SUNROOF | BOSE | 360 CAM | REMOTE START |",
+      "vin": "3N1CP5DV5NL505671",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/10a7937b4640.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 17998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Nissan Pathfinder PLATINUM | 3RD ROW SEATS | 360 CAM | REMOTE START |",
+      "vin": "5N1DR3DF9NC201727",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1c37c05fa776.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used",
+      "price": 34998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Nissan Rogue SV | 1.5L TURBO | HEATED SEATS + WHEEL | PANO ROOF | 360 CAM",
+      "vin": "JN8BT3BB6NW331870",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7fbec5bd3040.html",
       "year": 2022,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 22798.0,
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -1939,17 +1902,6 @@
       "model": "Sentra",
       "condition": "used",
       "price": 20329.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 1500 Classic Crew Cab SLT",
-      "vin": "1C6RR7LT0NS240289",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2b324d4a1d9f.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -1986,25 +1938,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 2500 Mega Cab Limited",
-      "vin": "3C6UR5TL5NG124088",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5e1f2d65a362.html",
+      "name": "2022 RAM 1500 Sport | 5.7L HEMI | GT PKG | LEVEL 2 | ALPINE | NAV | 3.92 ANTI-SPIN | LINER",
+      "vin": "1C6SRFVTXNN432262",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/847e09b54a60.html",
       "year": 2022,
       "make": "RAM",
-      "model": "2500",
+      "model": "1500",
       "condition": "used",
-      "price": 72995.0,
+      "price": 39695.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota Corolla LE | HEATED SEATS | CARPLAY | FUEL EFFICIENT",
-      "vin": "5YFBPMBE5NP288602",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/79e447e97d01.html",
+      "name": "2022 Toyota 4Runner TRD Sport | 4.0L V6 | 7-PASS | SUNROOF | NAV | HEATED SEATS",
+      "vin": "JTESU5JR3N5974732",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f9983ddc8cae.html",
       "year": 2022,
       "make": "Toyota",
-      "model": "Corolla",
+      "model": "4Runner",
       "condition": "used",
-      "price": 22887.0,
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Toyota 4Runner ",
+      "vin": "JTERU5JR4N6042547",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ca5b7dbae06d.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "4Runner",
+      "condition": "used",
+      "price": 46591.0,
       "price_currency": "CAD"
     },
     {
@@ -2030,14 +1993,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Buick Envision Avenir",
-      "vin": "LRBFZSR4XPD014149",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d52922da1e84.html",
+      "name": "2023 BMW X3 xDrive30i - LEATHER - HEATED WHEEL - PANOROOF",
+      "vin": "5UX53DP05P9R94126",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1f213f909124.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "used",
+      "price": 31995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Buick Envision AVENIR / TECHNOLOGY PKG 2 / NO ACCIDENTS",
+      "vin": "LRBFZSR49PD013526",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/59c391ad64b6.html",
       "year": 2023,
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 33723.0,
+      "price": 31900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Buick Envision Avenir",
+      "vin": "LRBFZSR4XPD014149",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/476582a31235.html",
+      "year": 2023,
+      "make": "Buick",
+      "model": "Envision",
+      "condition": "used",
+      "price": 30946.0,
       "price_currency": "CAD"
     },
     {
@@ -2048,6 +2033,17 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used"
+    },
+    {
+      "name": "2023 Chevrolet Malibu Sedan LT",
+      "vin": "1G1ZD5ST4PF240930",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8f0d76e828ee.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "condition": "used",
+      "price": 20887.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2023 Chevrolet Silverado 1500 RST | 6.2L V8 | TRUE NORTH ED PLUS | LEATHER PKG | SAFETY PKG | Z71 OFF-ROAD PKG | BUCKETS | 20S",
@@ -2091,6 +2087,17 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Chevrolet Silverado 1500 Custom",
+      "vin": "1GCPDBEK7PZ113037",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/661757be4ad2.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 34500.0,
       "price_currency": "CAD"
     },
     {
@@ -2149,25 +2156,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Trailblazer RS - HEATED WHEEL - HEATED SEATS - REMOTE START",
-      "vin": "KL79MUSL2PB142937",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6cce4069730d.html",
+      "name": "2023 Dodge Charger SXT / SUNROOF / AWD / PLUS PKG / TECH PKG /  HAIL SPECIAL",
+      "vin": "2C3CDXJGXPH577022",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8dee8b738115.html",
       "year": 2023,
-      "make": "Chevrolet",
-      "model": "Trailblazer",
+      "make": "Dodge",
+      "model": "Charger",
       "condition": "used",
-      "price": 22995.0,
+      "price": 23900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Traverse LT TRUE NORTH / PREMIUM PKG / CONVENIENCE & CONFIDENCE PKG",
-      "vin": "1GNEVHKW8PJ195560",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9be9cba80461.html",
+      "name": "2023 Ford Escape ST-Line | TECH PACKAGE#1",
+      "vin": "1FMCU9MN5PUA93222",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e07e16ccc05e.html",
       "year": 2023,
-      "make": "Chevrolet",
-      "model": "Traverse",
+      "make": "Ford",
+      "model": "Escape",
       "condition": "used",
-      "price": 34900.0,
+      "price": 19777.0,
       "price_currency": "CAD"
     },
     {
@@ -2226,17 +2233,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 XLT",
-      "vin": "1FTFW1E81PKE17252",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/821352819884.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 40944.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 GMC Acadia DENALI / ULTIMATE PACKAGE / PANO ROOF / 1 OWNER",
       "vin": "1GKKNXLS0PZ190439",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a46bd5c590fa.html",
@@ -2245,6 +2241,17 @@
       "model": "Acadia",
       "condition": "used",
       "price": 39500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 GMC Acadia SLT / ELEVATION EDITION / LEATHER SEATS / SUNROOF / 1 OWNER NO ACCIDENTS",
+      "vin": "1GKKNULS7PZ258413",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/887cdc16e0ba.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Acadia",
+      "condition": "used",
+      "price": 36900.0,
       "price_currency": "CAD"
     },
     {
@@ -2270,28 +2277,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 GMC Sierra 1500 Denali - 6.2 - LONG BOX - TECH PACKAGE",
-      "vin": "1GTUUGELXPZ161205",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1ab0dc25c4b6.html",
-      "year": 2023,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 55997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 GMC Sierra 3500HD SLE | 6.6L V8 GAS | KODIAK PKG | 20S | X31 | GOOSENECK 5TH WHEEL PKG",
-      "vin": "1GT49TE74PF181982",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/94833cbf20ce.html",
-      "year": 2023,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "used",
-      "price": 49695.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 GMC Sierra 3500HD SLE | 6.6L DURAMAX | LONG BOX | CONV PKG | X31 | TRAILERING MIRRORS",
       "vin": "1GT49TEY6PF192989",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/df4ebf23d549.html",
@@ -2311,28 +2296,6 @@
       "model": "Sierra 3500HD",
       "condition": "used",
       "price": 60900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 GMC Sierra 3500HD SLE | 6.6L DURAMAX | KODIAK PKG | PREF PKG | 5TH WHEEL HITCH",
-      "vin": "1GT49TEY7PF195626",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/af1dad9ba551.html",
-      "year": 2023,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
-      "condition": "used",
-      "price": 67995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 GMC Yukon XL Denali | 3.0L DURAMAX | 22S | MAX TRAILERING | PANO ROOF | PWR BOARDS",
-      "vin": "1GKS2JKT4PR408723",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ea61fd330f07.html",
-      "year": 2023,
-      "make": "GMC",
-      "model": "Yukon XL",
-      "condition": "used",
-      "price": 69695.0,
       "price_currency": "CAD"
     },
     {
@@ -2380,6 +2343,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 GMC Yukon DENALI / 6.2L / PANO ROOF / NO ACCIDENTS",
+      "vin": "1GKS2DKL8PR464231",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f4bd5fa620d3.html",
+      "year": 2023,
+      "make": "GMC",
+      "model": "Yukon",
+      "condition": "used",
+      "price": 75900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Genesis GV70 3.5T Sport Plus",
+      "vin": "KMUMCDTC0PU087372",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3cf9e76aca0f.html",
+      "year": 2023,
+      "make": "Genesis",
+      "model": "GV70",
+      "condition": "used",
+      "price": 38455.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Hyundai Elantra Hybrid Luxury",
+      "vin": "KMHLN4AJ7PU078108",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4481cc27a13a.html",
+      "year": 2023,
+      "make": "Hyundai",
+      "model": "Elantra Hybrid",
+      "condition": "used",
+      "price": 19350.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Hyundai Elantra N LINE ULTIMATE / SUNROOF",
       "vin": "KMHLR4AF6PU523695",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ecfa0f083459.html",
@@ -2388,17 +2384,6 @@
       "model": "Elantra",
       "condition": "used",
       "price": 23900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Santa Fe Ultimate Calligraphy",
-      "vin": "5NMS5DAL8PH483760",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/eb3c87035419.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 26633.0,
       "price_currency": "CAD"
     },
     {
@@ -2424,17 +2409,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Jeep Grand Cherokee L Limited | 6 PASS | LOADED",
-      "vin": "1C4RJKBG8P8866194",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/90175d68b429.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "condition": "used",
-      "price": 35885.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Jeep Grand Cherokee Summit | HEADS UP DISPLAY | MASSAGE SEATS| LOADED",
       "vin": "1C4RJHEG3PC514037",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/820116fcbabb.html",
@@ -2443,6 +2417,17 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 41887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Jeep Wagoneer L Series III",
+      "vin": "1C4SJSDPXPS509102",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1e8867d19008.html",
+      "year": 2023,
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "condition": "used",
+      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
@@ -2466,15 +2451,6 @@
       "condition": "used",
       "price": 20888.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Soul GT-Line Limited",
-      "vin": "KNDJ53AUXP7878576",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a619c7566266.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used"
     },
     {
       "name": "2023 Mercedes-Benz GLC Coupe GLC 300",
@@ -2552,17 +2528,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Nissan Rogue SV MIDNIGHT | MOONROOF | 360 CAM | REMOTE START |",
-      "vin": "JN8BT3BB4PW185407",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/166bb7783d17.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 24998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Nissan Rogue SL | MOONROOF | 360 CAM | REMOTE START | CARPLAY |",
       "vin": "JN8BT3CBXPW222474",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a231429bf8a3.html",
@@ -2618,14 +2583,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Nissan Sentra SV | FWD | CLOTH | BACK UP CAM | CARPLAY | REMOTE START |",
-      "vin": "3N1AB8CVXPY300930",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5955d5fae1c0.html",
+      "name": "2023 Nissan Rogue SV | MOONROOF | BACK UP CAM | REMOTE START |",
+      "vin": "JN8BT3BB9PW217073",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6bd36d15e3ac.html",
       "year": 2023,
       "make": "Nissan",
-      "model": "Sentra",
+      "model": "Rogue",
       "condition": "used",
-      "price": 19129.0,
+      "price": 24729.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Rogue PLATINUM | MOONROOF | 360 CAM | HEADS UP | REMOTE START |",
+      "vin": "JN8BT3DD8PW319799",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1d54d9ab737e.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 28498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Rogue PLATINUM | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "JN8BT3DD1PW319711",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/89b3323ccef6.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 28498.0,
       "price_currency": "CAD"
     },
     {
@@ -2659,6 +2646,17 @@
       "model": "1500 Classic",
       "condition": "used",
       "price": 38887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 RAM 1500 Classic Crew Cab SLT / 5.7L / NO ACCIDENTS",
+      "vin": "3C6RR7LTXPG626860",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/cc82e6592b57.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 33900.0,
       "price_currency": "CAD"
     },
     {
@@ -2706,14 +2704,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 Sport",
-      "vin": "1C6SRFVT6PN517604",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8bcb4a7c8dc3.html",
+      "name": "2023 RAM 1500 Classic Crew Cab Express",
+      "vin": "3C6RR7KT9PG583341",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d1bdb63a33c0.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 RAM 1500 Limited | 5.7L HEMI V8 | 3.92 ANTI-SPIN | 22S | 124.9 L TANK | TRAILER BRAKE",
+      "vin": "1C6SRFHT6PN515198",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/cf71b208600c.html",
       "year": 2023,
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 51498.0,
+      "price": 55695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 RAM 1500 Laramie",
+      "vin": "1C6SRFJT7PN613182",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/23a879097f99.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 47887.0,
       "price_currency": "CAD"
     },
     {
@@ -2750,6 +2770,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Toyota Corolla Cross XLE / LEATHER / SUNROOF / AWD / NO ACCIDENTS",
+      "vin": "7MUDAABG9PV048186",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3ef2915a2336.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 33900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Toyota Corolla Hatchback SE | FWD | CLOTH | BACK UP CAM |",
       "vin": "JTNK4MBEXP3206282",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/021dbd434676.html",
@@ -2758,6 +2789,17 @@
       "model": "Corolla",
       "condition": "used",
       "price": 24729.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Corolla Hybrid Hybrid LE | CLOTH | BACK UP CAM | HEATED SEATS | CARPLAY |",
+      "vin": "JTDBCMFE7P3019051",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d7ebc12e1ed0.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla Hybrid Hybrid",
+      "condition": "used",
+      "price": 26698.0,
       "price_currency": "CAD"
     },
     {
@@ -2805,14 +2847,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volvo XC60 Recharge ULTIMATE BRIGHT THEME",
-      "vin": "LYVH60DA1PB356197",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a7c04aee295d.html",
-      "year": 2023,
-      "make": "Volvo",
-      "model": "XC60",
+      "name": "2024 BMW 4 Series Gran Coupe M440I XDRIVE / 1 OWNER NO ACCIDENTS / ENTIRE CAR HAS PPF / FROZEN PAINT",
+      "vin": "WBA13AW02RFS23107",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/aa8229448f33.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "4 Series",
       "condition": "used",
-      "price": 49900.0,
+      "price": 61900.0,
       "price_currency": "CAD"
     },
     {
@@ -2838,25 +2880,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Cadillac XT4 PREMIUM LUXURY / ACTIVE SAFETY PKG / SUNROOF / COLD WEATHER PKG",
-      "vin": "1GYFZDR40RF201219",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9310642f2834.html",
+      "name": "2024 Cadillac XT4 AWD Sport",
+      "vin": "1GYFZFR41RF105028",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d4be7739605b.html",
       "year": 2024,
       "make": "Cadillac",
       "model": "XT4",
       "condition": "used",
-      "price": 44500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Cadillac XT4 SPORT | MOONROOF | BACK UP CAM | REMOTE START | CARPLAY |",
-      "vin": "1GYFZFR4XRF109577",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/bed8558eff02.html",
-      "year": 2024,
-      "make": "Cadillac",
-      "model": "XT4",
-      "condition": "used",
-      "price": 38629.0,
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
@@ -2871,47 +2902,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Colorado TRAIL BOSS / LEATHER SEATS / 1 OWNER NO ACCIDENTS",
-      "vin": "1GCPTEEK8R1153651",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7ad9ac95b6d3.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 45900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Equinox LT | AWD | BACK UP CAM | REMOTE START | HEATED SEATS |",
-      "vin": "3GNAXUEG9RL221441",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/65aaf348eaed.html",
+      "name": "2024 Chevrolet Equinox LS | AWD | BACK UP CAM | HEATED SEATS | REMOTE START |",
+      "vin": "3GNAXSEG2RL228476",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/10a6a0bee5d4.html",
       "year": 2024,
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 23929.0,
+      "price": 24498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Express 3500 Commercial Cutaway 3500 139-IN WB | 4.3L V6 | '14 CUBE | PWR + DRIVER CONV PKG",
-      "vin": "1GB0GRFP4R1199537",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c91c73c0d7a0.html",
+      "name": "2024 Chevrolet Silverado 1500 LT Trail Boss | 6.2L V8 | STD BOX | CONV PKG II | SAFETY PKG | LEATHER | SUNROOF | BUCKETS",
+      "vin": "3GCUDFEL9RG230012",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2e9285dc7f9e.html",
       "year": 2024,
       "make": "Chevrolet",
-      "model": "Express",
+      "model": "Silverado 1500",
       "condition": "used",
-      "price": 48995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Malibu Sedan 1LT | BACK UP CAM | CARPLAY  | REMOTE START | HEATED SEATS |",
-      "vin": "1G1ZD5ST2RF212918",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4ed8cf5c6d2f.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "used",
-      "price": 19929.0,
+      "price": 53995.0,
       "price_currency": "CAD"
     },
     {
@@ -2967,28 +2976,6 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 47997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Silverado 1500 LT Trail Boss",
-      "vin": "3GCUDFEL0RG344836",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4cf18d6c56a1.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 53995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Silverado 2500 ZR2 -6.6 V8 | Tech Package | No Accident",
-      "vin": "1GC4YYEY5RF269094",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4622a7ed5cd8.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Silverado 2500",
-      "condition": "used",
-      "price": 86995.0,
       "price_currency": "CAD"
     },
     {
@@ -3058,25 +3045,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9B6XRRE56475",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9b59e6f11017.html",
+      "name": "2024 Fiat 500e (RED) Edition | FULLY EV | HEATED SEATS | BACK UP CAM | CARPLAY |",
+      "vin": "ZFAFFAA43RX216680",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a9ccd8fe19e6.html",
       "year": 2024,
-      "make": "Ford",
-      "model": "Bronco Sport",
+      "make": "Fiat",
+      "model": "500e (RED) Edition",
       "condition": "used",
-      "price": 31990.0,
+      "price": 22798.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Bronco Sport Outer Banks",
-      "vin": "3FMCR9C61RRE37473",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7c8c8c7e169a.html",
+      "name": "2024 Ford Bronco Sport Big Bend",
+      "vin": "3FMCR9B63RRE87258",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/bc86e41e3da3.html",
       "year": 2024,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 29277.0,
+      "price": 27887.0,
       "price_currency": "CAD"
     },
     {
@@ -3091,14 +3078,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Escape Platinum",
-      "vin": "1FMCU9JA4RUA35445",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/75bd46eb2784.html",
+      "name": "2024 Ford Escape Platinum | AWD | FULLY LOADED",
+      "vin": "1FMCU9JA1RUB06925",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d91dd0fa8196.html",
       "year": 2024,
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 29887.0,
+      "price": 29450.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford Expedition Max Limited Max",
+      "vin": "1FMJK2A85REA52282",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5be671006be0.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "used",
+      "price": 62477.0,
       "price_currency": "CAD"
     },
     {
@@ -3110,6 +3108,17 @@
       "model": "Expedition",
       "condition": "used",
       "price": 59885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford F-150 XLT | 3.5L ECOBOOST | 302A | TOW-HAUL PKG | FX4 | BED UTILITY PKG",
+      "vin": "1FTFW3L8XRKE50817",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1a96c243e146.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 45308.0,
       "price_currency": "CAD"
     },
     {
@@ -3143,17 +3152,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 47990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT | 302A | FX4 OFFROAD PACKAGE",
-      "vin": "1FTFW3L88RKE51710",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1453180580a7.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 44990.0,
       "price_currency": "CAD"
     },
     {
@@ -3191,17 +3189,6 @@
     },
     {
       "name": "2024 Ford F-150 XLT",
-      "vin": "1FTEW3LP4RFA38498",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/dc0e09bc0735.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 48990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT",
       "vin": "1FTFW3L80RFA51620",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d3d663b33c9d.html",
       "year": 2024,
@@ -3209,39 +3196,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 50990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 TREMOR / 401A / 3.5L ECO / BLUECRUISE /",
-      "vin": "1FTFW4L80RFB03768",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/62ce60411b8a.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 52900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 LARIAT | 3.5L ECOBOOST | 501A | BLACK APP PKG | 20S | PANO ROOF | BED UTILITY PKG",
-      "vin": "1FTFW5L87RFB21271",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3d7abc8929a7.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 56995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT",
-      "vin": "1FTEW3LP6RFA21427",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/74b4d2d257d2.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 49500.0,
       "price_currency": "CAD"
     },
     {
@@ -3267,6 +3221,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Ford Maverick XLT | FX4 OFF-ROAD | 360 CAM | TOW PKG |",
+      "vin": "3FTTW8J96RRA63074",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c4b1578b8a06.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "used",
+      "price": 34498.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Ford Maverick XLT",
       "vin": "3FTTW8J99RRA62386",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9ec453969fa4.html",
@@ -3289,14 +3254,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Transit Passenger Van T350",
+      "name": "2024 Ford Transit Minibus T350",
       "vin": "1FBAX9C87RKB19336",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/79f4f328015b.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/55bad4497276.html",
       "year": 2024,
       "make": "Ford",
       "model": "Transit",
       "condition": "used",
-      "price": 68990.0,
+      "price": 71990.0,
       "price_currency": "CAD"
     },
     {
@@ -3311,28 +3276,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 GMC HUMMER EV SUV 3X | SUPER CRUISE | 360 CAM | BOSE | CRABWALK | WTF MODE",
-      "vin": "1GKB0RDC8RU112198",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/526b7630bc0c.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Hummer EV",
-      "condition": "used",
-      "price": 93995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 GMC Sierra 1500 SLE / PREFERREF PKG / CONVENIENCE PKG / 1 OWNER NO ACCIDENTS",
-      "vin": "3GTPUBEK5RG349169",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d482f958615d.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 45900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 GMC Sierra 1500 SLE | 5.3L | X31 OFF ROAD | CREW CAB | SHORT BOX |",
       "vin": "3GTUUBED2RG423751",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/27a587312949.html",
@@ -3341,6 +3284,17 @@
       "model": "Sierra 1500",
       "condition": "used",
       "price": 44998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 GMC Sierra 1500 ELEVATION / PREMIUM PKG / SUNROOF / 3.0L DIESEL / X31 / LEATHER",
+      "vin": "1GTUUCE87RZ212974",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/342179549a8b.html",
+      "year": 2024,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 44900.0,
       "price_currency": "CAD"
     },
     {
@@ -3366,14 +3320,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 GMC Sierra 2500HD Crew Cab AT4 / DURAMAX / PREMIUM PLUS PKG / 1 OWNER NO ACCIDENTS",
+      "name": "2024 GMC Sierra 2500HD AT4 / DURAMAX / PREMIUM PLUS PKG / 1 OWNER NO ACCIDENTS",
       "vin": "1GT49PEY3RF171799",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f9629dc025da.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/41c04618fc15.html",
       "year": 2024,
       "make": "GMC",
       "model": "Sierra 2500HD",
       "condition": "used",
-      "price": 74800.0,
+      "price": 72900.0,
       "price_currency": "CAD"
     },
     {
@@ -3410,14 +3364,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 GMC Sierra 3500HD Denali Ultimate",
-      "vin": "1GT49YEY9RF232241",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/863a9d6215e1.html",
+      "name": "2024 GMC Sierra 3500HD SLE / CONVENIENCE PKG / 5TH WHEEL PREP / REMOTE START & HEAT PKG",
+      "vin": "1GT49TE78RF334396",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/03405979a55d.html",
       "year": 2024,
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 89995.0,
+      "price": 49900.0,
       "price_currency": "CAD"
     },
     {
@@ -3430,26 +3384,6 @@
       "condition": "used"
     },
     {
-      "name": "2024 GMC Terrain SLE",
-      "vin": "3GKALTEG1RL343956",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c2c5c6b79935.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used"
-    },
-    {
-      "name": "2024 GMC Terrain SLT / TECH PKG / PANO ROOF / LEATHER SEATS / 1 OWNER NO ACCIDENTS",
-      "vin": "3GKALVEG2RL285321",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d337af5cf41a.html",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 35900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 GMC Terrain SLE - HEATED SEATS - REMOTE START - BACKUP CAMERA",
       "vin": "3GKALTEG5RL139984",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/47ab5e6c2c72.html",
@@ -3458,6 +3392,17 @@
       "model": "Terrain",
       "condition": "used",
       "price": 27883.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 GMC Yukon XL SLT",
+      "vin": "1GKS2GKT0RR120283",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/67d80e25df05.html",
+      "year": 2024,
+      "make": "GMC",
+      "model": "Yukon XL",
+      "condition": "used",
+      "price": 46900.0,
       "price_currency": "CAD"
     },
     {
@@ -3516,23 +3461,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Jeep Grand Cherokee L Limited",
-      "vin": "1C4RJKBG1R8547898",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/44706f58ebdd.html",
+      "name": "2024 Jeep Compass Sport",
+      "vin": "3C4NJDAN9RT610810",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e79b47599735.html",
+      "year": 2024,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used",
+      "price": 21887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Jeep Grand Cherokee L Limited | 3.6L V6 | 7-PASS | TRAILER TOW GRP | LUXRY TECH GRP II | BLACK APP PKG",
+      "vin": "1C4RJKBG6R8944605",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8c2e6184128c.html",
       "year": 2024,
       "make": "Jeep",
       "model": "Grand Cherokee L",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Jeep Grand Cherokee Altitude | SUNROOF | PREFERRED PKG",
-      "vin": "1C4RJHAG6R8943376",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d68523a8fac8.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
       "condition": "used",
-      "price": 38500.0,
+      "price": 45795.0,
       "price_currency": "CAD"
     },
     {
@@ -3580,6 +3527,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Kia Forte Sedan ",
+      "vin": "3KPF34AD2RE817128",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fac4edafac49.html",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Forte Sedan",
+      "condition": "used",
+      "price": 20888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Kia Sportage LX",
       "vin": "KNDPUCDF8R7303406",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c7f89f201dd8.html",
@@ -3599,17 +3557,6 @@
       "model": "Telluride",
       "condition": "used",
       "price": 40900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Lincoln Nautilus Reserve",
-      "vin": "5LMPJ8KA6RJ824374",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a2235c79e9a4.html",
-      "year": 2024,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "used",
-      "price": 54990.0,
       "price_currency": "CAD"
     },
     {
@@ -3635,6 +3582,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Mazda CX-90 MHEV GT-P / LOADED ALL OPTION / NO ACCIDENTS",
+      "vin": "JM3KKDHC1R1139013",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/22b6a0de18bc.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-90 MHEV",
+      "condition": "used",
+      "price": 34900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Mitsubishi Outlander GT Premium - Leather | Sunroof | Carplay",
       "vin": "JA4T5WA92RZ608555",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/08d2f833011d.html",
@@ -3649,6 +3607,17 @@
       "name": "2024 Mitsubishi RVR ES | 4WD | HEATED SEATS | FUEL EFFICIENT",
       "vin": "JA4AJUAU5RU607229",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9b7f45fef063.html",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "RVR",
+      "condition": "used",
+      "price": 22887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mitsubishi RVR ",
+      "vin": "JA4AJVAW6RU608431",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9cab43775365.html",
       "year": 2024,
       "make": "Mitsubishi",
       "model": "RVR",
@@ -3679,54 +3648,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Kicks SR",
-      "vin": "3N1CP5DV6RL545666",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/41001f211ff3.html",
+      "name": "2024 Nissan Kicks SR PREMIUM | LEATHER | 360 CAM | BOSE | REMOTE START |",
+      "vin": "3N1CP5DV7RL533039",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/18b56f9e110f.html",
       "year": 2024,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 21955.0,
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Murano SV | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
-      "vin": "5N1AZ2BS8RC117644",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f7ae2f10c2a5.html",
+      "name": "2024 Nissan Kicks SV | BACK UP CAM | REMOTE START | HEATED SEATS | CARPLAY |",
+      "vin": "3N1CP5CV8RL568531",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/106c4f520e61.html",
       "year": 2024,
       "make": "Nissan",
-      "model": "Murano",
+      "model": "Kicks",
       "condition": "used",
-      "price": 28659.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Pathfinder SV",
-      "vin": "5N1DR3BE2RC284773",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/57d00d266a79.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Nissan Pathfinder SV",
-      "vin": "5N1DR3BE3RC270994",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f83b70d7c81e.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Nissan Pathfinder SV | MOONROOF | 360 CAM | 3RD ROW | REMOTE START |",
-      "vin": "5N1DR3BE3RC289223",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8c27206cf02b.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 41929.0,
+      "price": 25500.0,
       "price_currency": "CAD"
     },
     {
@@ -3763,17 +3703,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Rogue S",
-      "vin": "JN8BT3AB7RW429409",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2b81abc7c337.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 23900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Nissan Rogue SV | MOONROOF | 360 CAM | REMOTE START | CARPLAY |",
       "vin": "JN8BT3BB4RW170943",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/37dfdf303949.html",
@@ -3782,28 +3711,6 @@
       "model": "Rogue",
       "condition": "used",
       "price": 26129.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue S | AWD | BACK UP CAM | REMOTE START | HEATED SEATS |",
-      "vin": "JN8BT3AB2RW438079",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/eeca34914d68.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 24529.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue PLATINUM | MOONROOF | BOSE | 360 CAM | REMOTE START |",
-      "vin": "JN8BT3DD5RW255854",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/189e3b04f655.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 32629.0,
       "price_currency": "CAD"
     },
     {
@@ -3818,18 +3725,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Rogue S",
-      "vin": "JN8BT3AB9RW175301",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/87c03bee8f8c.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used"
-    },
-    {
       "name": "2024 Nissan Rogue S | AWD | BACK UP CAM | REMOTE START | HEATED SEATS |",
-      "vin": "JN8BT3AB6RW447450",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f1e70a645600.html",
+      "vin": "JN8BT3ABXRW436015",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ad51781eb58a.html",
       "year": 2024,
       "make": "Nissan",
       "model": "Rogue",
@@ -3838,14 +3736,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Sentra SV | BACK UP CAM | HEATED SEATS | CARPLAY | REMOTE",
-      "vin": "3N1AB8CV4RY358292",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4570666382fc.html",
+      "name": "2024 Nissan Rogue S | AWD | BACK UP CAM | REMOTE START | HEATED SEATS |",
+      "vin": "JN8BT3AB9RW175301",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c894673cd0a7.html",
       "year": 2024,
       "make": "Nissan",
-      "model": "Sentra",
+      "model": "Rogue",
       "condition": "used",
-      "price": 21998.0,
+      "price": 24998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Rogue PLATINUM | MOONROOF | 360 CAM | BOSE AUDIO | REMOTE START |",
+      "vin": "JN8BT3DD5RW255594",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e3e8849e1b0b.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 32898.0,
       "price_currency": "CAD"
     },
     {
@@ -3871,14 +3780,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota Corolla LE - Bluetooth | Fuel Efficient | No Accident",
-      "vin": "5YFB4MDE5RP131759",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/177bb16cff0d.html",
+      "name": "2024 RAM 3500 Tradesman | 6.7L HO CUMMINS | AISIN | LONG BOX | DUALLY | LEATHER | 5TH WHEEL",
+      "vin": "3C63RRGL4RG263812",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5e9756b9ec6f.html",
+      "year": 2024,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 64995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Corolla Hybrid LE",
+      "vin": "JTDBCMFE6R3049970",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/12e49bfe4e35.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla Hybrid",
+      "condition": "used",
+      "price": 29887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Corolla LE | CLOTH | BACK UP CAM | HEATED SEATS | CARPLAY |",
+      "vin": "5YFB4MDE7RP183779",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/05bcc680e008.html",
       "year": 2024,
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used",
-      "price": 25495.0,
+      "price": 24298.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Corolla LE",
+      "vin": "5YFB4MDE2RP172396",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/847f179f6e9e.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 23990.0,
       "price_currency": "CAD"
     },
     {
@@ -3890,6 +3832,17 @@
       "model": "RAV4",
       "condition": "used",
       "price": 45900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota RAV4 LE",
+      "vin": "2T3B1RFV7RC432219",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f15c1c24d842.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -3913,25 +3866,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 BMW X2 XDRIVE28I | MOONROOF | BACK UP CAM | CARPLAY | HEATED STEERING |",
-      "vin": "WBX63GM01S5278936",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/78187b14906c.html",
+      "name": "2025 Buick Enclave Preferred",
+      "vin": "5GAEVARS8SJ249727",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/586a6d3faa1f.html",
       "year": 2025,
-      "make": "BMW",
-      "model": "X2",
+      "make": "Buick",
+      "model": "Enclave",
       "condition": "used",
-      "price": 31959.0,
+      "price": 44887.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Buick Envision PREFERRED / SUNROOF / 1 OWNER NO ACCIDENTS",
-      "vin": "LRBFZKE41SD101422",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ebd6c70b2669.html",
+      "name": "2025 Buick Enclave Sport Touring | 2.5L TURBO | POWER PKG | PANO ROOF | 360 CAMERA",
+      "vin": "5GAEVBRS4SJ127193",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e54426c6edbe.html",
+      "year": 2025,
+      "make": "Buick",
+      "model": "Enclave",
+      "condition": "used",
+      "price": 41995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Buick Envision Avenir",
+      "vin": "LRBFZME42SD008033",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3c2264b9aeca.html",
       "year": 2025,
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 40500.0,
+      "price": 34524.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Buick Envision Sport Touring - LEATHER - HEATED WHEEL - HEATED SEATS",
+      "vin": "LRBFZLE41SD057623",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e0f2f8034be7.html",
+      "year": 2025,
+      "make": "Buick",
+      "model": "Envision",
+      "condition": "used",
+      "price": 39998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Buick Envista SPORT TOURING / CONVENIENCE 2 & ADVANCED SAFTY / NO ACCIDENTS",
+      "vin": "KL47LBE27SB166884",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9db011687fe4.html",
+      "year": 2025,
+      "make": "Buick",
+      "model": "Envista",
+      "condition": "used",
+      "price": 26900.0,
       "price_currency": "CAD"
     },
     {
@@ -3954,17 +3940,6 @@
       "model": "Equinox",
       "condition": "used",
       "price": 34695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Express Passenger LS / 12 PASSENGER / 6.6L V8 / 1 OWNER NO ACCIDENTS",
-      "vin": "1GAZGNF75S1137185",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5b151c499877.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Express",
-      "condition": "used",
-      "price": 59900.0,
       "price_currency": "CAD"
     },
     {
@@ -3998,17 +3973,6 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 49995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Silverado 1500 LT TRAIL BOSS / 6.2L / SUNROOF / LEATHER BUCKET SEATS / ACTIVE EXHAUST",
-      "vin": "3GCUKFEL8SG319453",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/70f1e433c23a.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 57900.0,
       "price_currency": "CAD"
     },
     {
@@ -4056,17 +4020,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Silverado 1500 LT TRAIL BOSS / DIESEL / LEATHER BUCKET SEATS / SUNROOF / Z71",
-      "vin": "3GCUKFE84SG100906",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/bc9c4d5d4793.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 52300.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Chevrolet Silverado 1500 RST / Z71 / 5.3L / CONVENIENCE PKG / NO ACCIDENTS",
       "vin": "2GCUKEED7S1181724",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/18952678cf97.html",
@@ -4089,17 +4042,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Silverado 1500 ZR2 / TECH PKG / SUNROOF / NO ACCIDENTS",
-      "vin": "3GCUKHE88SG146220",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/cf4ed0f2f95c.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 65700.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Chevrolet Silverado 1500 RST / 3.0L DIESEL / BUCKET SEATS / CONVENIENCE PKG 1 & 2",
       "vin": "1GCUKEE88SZ338557",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ef560f15b0bd.html",
@@ -4108,6 +4050,17 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 57900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chevrolet Silverado 2500 Z71 - 6.6L GAS - BACKUP CAMERA - HEATED MIRRORS - NEW TIRES",
+      "vin": "1GC4KME76SF101665",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3d7cbfd056a4.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 2500",
+      "condition": "used",
+      "price": 51999.0,
       "price_currency": "CAD"
     },
     {
@@ -4122,14 +4075,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Traverse RS - LEATHER - SUNROOF - HEATED/COOLED SEATS",
-      "vin": "1GNEVLRS6SJ181445",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/76af6051713b.html",
+      "name": "2025 Chevrolet Traverse LT",
+      "vin": "1GNEVGRS7SJ228358",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/282f57971246.html",
       "year": 2025,
       "make": "Chevrolet",
       "model": "Traverse",
       "condition": "used",
-      "price": 58998.0,
+      "price": 44900.0,
       "price_currency": "CAD"
     },
     {
@@ -4141,28 +4094,6 @@
       "model": "Trax",
       "condition": "used",
       "price": 25900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Trax 2RS",
-      "vin": "KL77LJE28SC326178",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f23cdc7d0100.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 24900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chrysler Grand Caravan SXT | 3.6L V6 | HEATED SEATS  + WHEEL | PWR DOORS + GATE",
-      "vin": "2C4RC1ZG6SR588712",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d2db6fced170.html",
-      "year": 2025,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
@@ -4178,17 +4109,6 @@
     },
     {
       "name": "2025 Chrysler Grand Caravan SXT | 3.6L V6 | HEATED SEATS + WHEEL | PWR DOORS + GATE",
-      "vin": "2C4RC1ZGXSR605351",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f93cc5e901d8.html",
-      "year": 2025,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 42495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chrysler Grand Caravan SXT | 3.6L V6 | HEATED SEATS + WHEEL | PWR DOORS + GATE",
       "vin": "2C4RC1ZG9SR542856",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fae4a62ae3bf.html",
       "year": 2025,
@@ -4196,6 +4116,17 @@
       "model": "Grand Caravan",
       "condition": "used",
       "price": 37495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chrysler Grand Caravan SXT | 3.6L V6 | HEATED SEATS + WHEEL | PWR DOORS + GATE",
+      "vin": "2C4RC1ZG6SR605346",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/083bb3eb4c2e.html",
+      "year": 2025,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -4221,13 +4152,26 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chrysler Pacifica Limited",
-      "vin": "2C4RC1GG3SR545772",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/571ee85bdf7a.html",
+      "name": "2025 Chrysler Pacifica LIMITED",
+      "vin": "2C4RC1GG1SR533023",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6905137a0586.html",
       "year": 2025,
       "make": "Chrysler",
       "model": "Pacifica",
-      "condition": "used"
+      "condition": "used",
+      "price": 34900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Chrysler Pacifica LIMITED | LEATHER | BACK UP CAM | REMOTE START |",
+      "vin": "2C4RC1GG3SR545772",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c2cf6b3f39c3.html",
+      "year": 2025,
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "condition": "used",
+      "price": 34529.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Chrysler Pacifica Limited",
@@ -4252,14 +4196,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Escape Active",
-      "vin": "1FMCU9GN7SUB06010",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/bed1e356fe7a.html",
+      "name": "2025 Dodge Durango R/T Plus",
+      "vin": "1C4SDJCT7SC513241",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/31f5f0c6f36c.html",
       "year": 2025,
-      "make": "Ford",
-      "model": "Escape",
+      "make": "Dodge",
+      "model": "Durango",
       "condition": "used",
-      "price": 25922.0,
+      "price": 42487.0,
       "price_currency": "CAD"
     },
     {
@@ -4285,36 +4229,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford F-150 XLT | FX4 OFF ROAD | 3.5 ECO | SHORT BOX",
-      "vin": "1FTFW3L8XSKE12686",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3b58d60e4315.html",
+      "name": "2025 Ford F-150 XLT | 3.5L ECOBOOST | 302A | 3.55 LOCKER | FX4 | 136L TANK | 360 CAMERA",
+      "vin": "1FTFW3L8XSKE13725",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c13c156c313f.html",
       "year": 2025,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 51990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford F-150 XLT | 302A | FX4 OFF ROAD | 3.5 ECOBOOST",
-      "vin": "1FTFW3L89SKD80071",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/053381b38c87.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 50990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford F-150 XLT | 302A | FX4 OFFROAD",
-      "vin": "1FTFW3L87SKE12192",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/12c25a34280d.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 51990.0,
+      "price": 48495.0,
       "price_currency": "CAD"
     },
     {
@@ -4329,28 +4251,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford F-150 XLT 302A | FX4 OFFROAD | SHORTBOX | 3.5L ECOBOOST",
-      "vin": "1FTFW3L83SKE13744",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/71616c15e9ab.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 51990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford F-150 XLT",
-      "vin": "1FTFW3L83SKD78073",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/61251619fe19.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 53990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Ford F-150 LARIAT",
       "vin": "1FTFW5L89SKE21214",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/244e177a4255.html",
@@ -4358,40 +4258,18 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 58990.0,
+      "price": 58490.0,
       "price_currency": "CAD"
     },
     {
       "name": "2025 Ford F-150 XLT",
-      "vin": "1FTFW3L87SKE49419",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/281cd7ce1466.html",
+      "vin": "1FTFW3L57SKE48969",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6851427bece8.html",
       "year": 2025,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 53885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford F-150 TREMOR",
-      "vin": "1FTFW4L89SFA39719",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5051612b5bd5.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 66477.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford F-150 Tremor",
-      "vin": "1FTFW4L88SFA40070",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b881181a0711.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 65755.0,
+      "price": 51995.0,
       "price_currency": "CAD"
     },
     {
@@ -4406,6 +4284,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Ford Transit Cargo Van T-350 148-IN WB | 3.5L V6 | 101A | AWD | INTERIOR UP PKG",
+      "vin": "1FTBW2Y82SKA09769",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fef908c95d7b.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Transit Cargo",
+      "condition": "used",
+      "price": 55995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 GMC Acadia ELEVATION / 1 OWNER NO ACCIDENTS",
       "vin": "1GKENNRSXSJ211071",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d80ead4c0ca5.html",
@@ -4417,25 +4306,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 GMC Acadia Elevation",
-      "vin": "1GKENNRS2SJ181578",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d418c977e762.html",
+      "name": "2025 GMC Acadia Elevation | 2.5L TURBO | 7-PASS | PREM PKG | 20S | 360 CAM | BOSE | ADAPTIVE CRUISE",
+      "vin": "1GKENNRS7SJ278503",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d889591c3a44.html",
       "year": 2025,
       "make": "GMC",
       "model": "Acadia",
       "condition": "used",
-      "price": 48495.0,
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 GMC Sierra 1500 AT4",
+      "name": "2025 GMC Sierra 1500 AT4 | 6.2L V8 | TECH PKG | PREF PKG | SUNROOF | ACTIVE EXHAUST",
       "vin": "3GTUUEEL6SG372060",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d86c2711a4cd.html",
       "year": 2025,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 65998.0,
+      "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 GMC Sierra 1500 SLE | 5.3L V8 | PREF PKG | SAFETY PLUS PKG | MAX TRAILERING PKG",
+      "vin": "3GTUUBED7SG306351",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e7b4c8aec4c5.html",
+      "year": 2025,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 51495.0,
       "price_currency": "CAD"
     },
     {
@@ -4446,18 +4346,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 59500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 GMC Sierra 1500 AT4 / TECHNOLOGY PACKAGE / SUNROOF / ACTIVE EXHAUST",
-      "vin": "3GTUUEEL4SG275875",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/82fca1a87140.html",
-      "year": 2025,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 65900.0,
+      "price": 58450.0,
       "price_currency": "CAD"
     },
     {
@@ -4468,7 +4357,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 62885.0,
+      "price": 61450.0,
       "price_currency": "CAD"
     },
     {
@@ -4479,29 +4368,29 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 65995.0,
+      "price": 64995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 GMC Sierra 1500 Denali - DIESEL - LEATHER - HEATED/COOLED SEATS - REMOTE START",
-      "vin": "3GTUUGE89SG196774",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/047e99aecacf.html",
+      "name": "2025 GMC Sierra 1500 AT4 | 6.2L V8 | TECH PKG | AT4 PREM PKG | SUNROOF | PERF EXHAUST",
+      "vin": "1GTUUEEL6SZ200367",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3bddca1d434b.html",
       "year": 2025,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 68997.0,
+      "price": 60995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 GMC Yukon XL Denali",
-      "vin": "1GKS2JRL8SR127913",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/dc65ebc99b95.html",
+      "name": "2025 GMC Sierra 3500HD DENALI / DURAMAX / SUNROOF / X31",
+      "vin": "1GT4UWEY3SF268497",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2b8345385001.html",
       "year": 2025,
       "make": "GMC",
-      "model": "Yukon XL",
+      "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 93995.0,
+      "price": 86900.0,
       "price_currency": "CAD"
     },
     {
@@ -4527,6 +4416,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Genesis G70 3.3T Sport",
+      "vin": "KMTG54SEXSU159279",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/72578d8b16dc.html",
+      "year": 2025,
+      "make": "Genesis",
+      "model": "G70",
+      "condition": "used",
+      "price": 39999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Genesis GV70 2.5T PRESTIGE / 1 OWNER NO ACCIDENTS",
+      "vin": "KMUMADTB5SU200755",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fcd5dc3e16fa.html",
+      "year": 2025,
+      "make": "Genesis",
+      "model": "GV70",
+      "condition": "used",
+      "price": 47300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda Odyssey SPORT-L / LEATHER / SUNROOF / 1 OWNER NO ACCIDENTS",
+      "vin": "5FNRL6H70SB501008",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a74bf4c16909.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 44000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Honda Odyssey SPORT-L / LEATHER / SUNROOF / 8 PASSENGER / 1 OWNER",
+      "vin": "5FNRL6H79SB503274",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/85cb4f7e75ab.html",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 44900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Hyundai Elantra PREFERRED WITH SUNROOF & TECHNOLOGY PKG / NO ACCIDENTS",
       "vin": "KMHLM4DG3SU007130",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/79251784b8ff.html",
@@ -4534,7 +4467,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 22900.0,
+      "price": 20900.0,
       "price_currency": "CAD"
     },
     {
@@ -4545,7 +4478,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 23500.0,
+      "price": 21500.0,
       "price_currency": "CAD"
     },
     {
@@ -4556,7 +4489,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 23900.0,
+      "price": 21500.0,
       "price_currency": "CAD"
     },
     {
@@ -4567,7 +4500,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 24700.0,
+      "price": 21500.0,
       "price_currency": "CAD"
     },
     {
@@ -4578,18 +4511,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 25700.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Elantra LUXURY / 1 OWNER NO ACCIDENTS",
-      "vin": "KMHLN4DG9SU050254",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d53916646df6.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 25900.0,
+      "price": 23500.0,
       "price_currency": "CAD"
     },
     {
@@ -4604,36 +4526,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Elantra PREFERRED | HEATED SEATS | HEATED WHEEL",
-      "vin": "KMHLM4DG5SU024852",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/90123e8c6505.html",
+      "name": "2025 Hyundai Elantra Preferred",
+      "vin": "KMHLM4DG0SU970373",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e701d24fb8a5.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 24887.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Kona Electric PREFERRED | TREND PKG | FULLY EV | LEATHER | MOONR",
-      "vin": "KM8HD3A66SU020241",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/68fe5f18f4fd.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "used",
-      "price": 36329.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Kona PREFERRED W TREND / NO ACCIDENTS",
-      "vin": "KM8HCCAB9SU310781",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0ffcab3aa697.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 30900.0,
+      "price": 22490.0,
       "price_currency": "CAD"
     },
     {
@@ -4645,17 +4545,6 @@
       "model": "Palisade",
       "condition": "used",
       "price": 43977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Santa Fe Luxury | 2.5L I4 TURBO | VENTED SEATS | SUNROOF | 360 CAMERA | NAV",
-      "vin": "5NMP4DGL7SH135196",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5fa3c0cfd930.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -4672,12 +4561,34 @@
     {
       "name": "2025 Hyundai Tucson Hybrid N-Line",
       "vin": "KM8JCDD1XSU283732",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3def655ec7c0.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d1a98578267c.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "used",
-      "price": 34997.0,
+      "price": 31379.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Tucson Hybrid Ultimate",
+      "vin": "KM8JCDD17SU388664",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d73ca51e9a4b.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "used",
+      "price": 39126.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Tucson Hybrid Ultimate",
+      "vin": "KM8JCDD17SU373646",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2b8ce58d9375.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "used",
+      "price": 38688.0,
       "price_currency": "CAD"
     },
     {
@@ -4692,25 +4603,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue PREFERRED | FUEL EFFICIENT",
-      "vin": "KMHRC8A31SU380379",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0ea8962b1e58.html",
+      "name": "2025 Hyundai Tucson PREFERRED| HTD SEATS / WHEEL | APPLE CARPLAY |",
+      "vin": "5NMJBCDE6SH511480",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/dd1f996ca239.html",
       "year": 2025,
       "make": "Hyundai",
-      "model": "Venue",
+      "model": "Tucson",
       "condition": "used",
-      "price": 22885.0,
+      "price": 29887.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Compass Latitude",
-      "vin": "3C4NJDBNXST606642",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/71b7f944d341.html",
+      "name": "2025 Jeep Grand Cherokee L Altitude | 3.6L V6 | TRAILER TOW PKG | SUNROOF | HEATED SEATS + WHEEL",
+      "vin": "1C4RJKAG6S8806537",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/082ad67e5d20.html",
       "year": 2025,
       "make": "Jeep",
-      "model": "Compass",
+      "model": "Grand Cherokee L",
       "condition": "used",
-      "price": 29887.0,
+      "price": 56998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Jeep Grand Cherokee L Limited | 3.6L V6 | TRAILER TOW PKG | LUX TECH GRP II | BLACK PKG",
+      "vin": "1C4RJKBG2S8806324",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c9cb44fc2f46.html",
+      "year": 2025,
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "condition": "used",
+      "price": 66995.0,
       "price_currency": "CAD"
     },
     {
@@ -4732,7 +4654,18 @@
       "make": "Jeep",
       "model": "Grand Cherokee L",
       "condition": "used",
-      "price": 67209.0,
+      "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Jeep Grand Cherokee Altitude | 3.6L V6 | SUNROOF | HEATED SEATS + WHEEL | STARTER",
+      "vin": "1C4RJHAG7S8750272",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/aad2f49c60b5.html",
+      "year": 2025,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 51995.0,
       "price_currency": "CAD"
     },
     {
@@ -4743,7 +4676,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 70595.0,
+      "price": 59995.0,
       "price_currency": "CAD"
     },
     {
@@ -4754,7 +4687,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 52995.0,
+      "price": 47995.0,
       "price_currency": "CAD"
     },
     {
@@ -4765,7 +4698,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 66950.0,
+      "price": 59995.0,
       "price_currency": "CAD"
     },
     {
@@ -4813,13 +4746,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage LX",
-      "vin": "KNDPUCDF2S7385669",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6b816dc4fe9a.html",
+      "name": "2025 Kia K4 EX | 2.0L I4 | HEATED SEATS + WHEEL | BLIND SPOT  | WIRELESS CHARGER",
+      "vin": "3KPFU4DE9SE131286",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/38f69735e978.html",
       "year": 2025,
       "make": "Kia",
-      "model": "Sportage",
-      "condition": "used"
+      "model": "K4",
+      "condition": "used",
+      "price": 22995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Kia Sportage LX",
@@ -4829,6 +4764,17 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used"
+    },
+    {
+      "name": "2025 Mazda CX-5 GS AWD",
+      "vin": "JM3KFBCL0S0688973",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e38794511eea.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 30988.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Mercedes-Benz CLA Coupe CLA 250 - Leather | Sunroof | No Accident",
@@ -4853,17 +4799,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks SV | AWD | BACK UP CAM | CARPLAY | REMOTE START |",
-      "vin": "3N8AP6CB1SL387345",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/673f559c4c03.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 24329.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Nissan Murano PLATINUM | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
       "vin": "5N1AZ3DT0SC101097",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/83a5b7d0dcd3.html",
@@ -4872,28 +4807,6 @@
       "model": "Murano",
       "condition": "used",
       "price": 39929.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Pathfinder PLATINUM | MOONROOF | 360 CAM | 3RD ROW SEATS | CA",
-      "vin": "5N1DR3DJ9SC235988",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9063f1b67419.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 53729.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Rogue SV",
-      "vin": "JN8BT3BB9SW425432",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8e7d41f27004.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 29885.0,
       "price_currency": "CAD"
     },
     {
@@ -4908,24 +4821,48 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Rogue SV | MOONROOF | BACK UP CAM | REMOTE START | CARPLAY |",
-      "vin": "JN8BT3BB7SW427891",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/864cb247b754.html",
+      "name": "2025 Nissan Rogue S | AWD | BACK UP CAM | HEATED SEATS | REMOTE START | CARPLAY |",
+      "vin": "JN8BT3AB3SW166714",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f73eb510c739.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 27639.0,
+      "price": 25798.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Rogue SV",
-      "vin": "JN8BT3BB3SW163374",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/62d61d80c574.html",
+      "name": "2025 Nissan Rogue S | AWD | BACK UP CAM | HEATED SEATS | REMOTE START |",
+      "vin": "JN8BT3AB5SW425719",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4759adcb9fd8.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "used"
+      "condition": "used",
+      "price": 26898.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Rogue SV | MOONROOF | BACK UP CAM | REMOTE START |",
+      "vin": "JN8BT3BB3SW163374",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b712faf23700.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 26929.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Sentra SV",
+      "vin": "3N1AB8CV2SY339228",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8a3e726c9b0e.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Sentra",
+      "condition": "used",
+      "price": 22888.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Nissan Versa SV | FWD | CLOTH | BACK UP CAM | HEATED SEATS |",
@@ -4939,14 +4876,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 RAM 1500 Tungsten",
-      "vin": "1C6SRFKP4SN647445",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/50c71d2c228d.html",
+      "name": "2025 RAM 1500 Rebel | 3.0L TT I6 | HEATED SEATS + WHEEL | ADAPTIVE CRUISE  | STARTER",
+      "vin": "1C6SRFLPXSN633886",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ef1c820bc028.html",
       "year": 2025,
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 75995.0,
+      "price": 57995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 RAM 1500 Rebel | 3.0L I6 TT | LEVEL 2 | 124.9 L TANK | VENTED SEATS | HARMAN KARDON",
+      "vin": "1C6SRFLP6SN647056",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/06ea9d73e939.html",
+      "year": 2025,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 60395.0,
       "price_currency": "CAD"
     },
     {
@@ -4994,6 +4942,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Subaru Outback Onyx",
+      "vin": "4S4BTDLC1S3149883",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5c315fa3abe4.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 38283.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Toyota Sienna LE HYBRID | BACK UP CAM | HEATED SEATS & STEERING | 8 PASSENGER |",
       "vin": "5TDGRKEC0SS229930",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8944853491d6.html",
@@ -5016,17 +4975,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Tacoma Double Cab BASE | LONG BOX",
-      "vin": "3TYLB5JN2ST068660",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e8c5e845aac6.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 46500.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Toyota Tundra Limited Hybrid | 3.4L TT V6 | VENTED SEATS | PANO ROOF | ADAPTIVE CRUISE",
       "vin": "5TFWC5DB8SX110590",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a69b4c702069.html",
@@ -5035,6 +4983,28 @@
       "model": "Tundra",
       "condition": "used",
       "price": 71995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Buick Envision Avenir",
+      "vin": "LRBFZSR41TD031710",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/895d1f5ab962.html",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Envision",
+      "condition": "used",
+      "price": 44903.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Cadillac Escalade PLATINUM SPORT / DEMO SAVINGS / NO LUXURY TAX",
+      "vin": "1GYS9GKL6TR368742",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f281ff2f5914.html",
+      "year": 2026,
+      "make": "Cadillac",
+      "model": "Escalade",
+      "condition": "used",
+      "price": 158000.0,
       "price_currency": "CAD"
     },
     {
@@ -5072,17 +5042,6 @@
     },
     {
       "name": "2026 Chevrolet Equinox AWD LT",
-      "vin": "3GNAXPEG7TL283171",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/563ebd84f85c.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "used",
-      "price": 37995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Equinox AWD LT",
       "vin": "3GNAXPEG1TL131435",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2cc5eb93fcec.html",
       "year": 2026,
@@ -5090,17 +5049,6 @@
       "model": "Equinox",
       "condition": "used",
       "price": 33955.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 1500 LT | 5.3L V8 | HEATED SEATS + WHEEL | PROTECTION PKG | LINERS",
-      "vin": "2GCUKDED8T1129868",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/bfc8f70b326a.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
@@ -5112,6 +5060,28 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 59900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 LT TRAIL BOSS / 5.3L / PREMIUM PKG / SUNROOF / NO ACCIDENTS",
+      "vin": "3GCUKFED3TG148363",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ba975453fa90.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 62900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss",
+      "vin": "3GCUKFED7TG147586",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/64af39a0cfa8.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 63995.0,
       "price_currency": "CAD"
     },
     {
@@ -5148,6 +5118,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG0TR187674",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b7d0d5eba212.html",
+      "year": 2026,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 45495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chrysler Pacifica Select | 3.6L V6 | 100TH ANN PKG | THEATRE FAM GRP II | 360 CAM",
+      "vin": "2C4RC3BG7TR233247",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f8f4cbd1ab89.html",
+      "year": 2026,
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "condition": "used",
+      "price": 51795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 AT4 | 3.0L DURAMAX | STD BOX | PREF PKG | VENTED SEATS | BOSE | NAV",
+      "vin": "3GTUUEE88TG151847",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9ae2fc2c8948.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 65395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Denali | 3.0L DURAMAX | STD BOX | TECH PKG | SUNROOF | VENTED SEATS",
+      "vin": "3GTUUGE85TG127436",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0048e9a50bd3.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 GMC Sierra 1500 SLT / PREMIUM PLUS / X31 / SAFETY CONVENIENCE & PREFERRED PKG'S",
       "vin": "3GTUUDED4TG247823",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/61d3e4580aaf.html",
@@ -5156,6 +5170,26 @@
       "model": "Sierra 1500",
       "condition": "used",
       "price": 70900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 AT4",
+      "vin": "1GTUUEE8XTZ297828",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ba4242ae65c0.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 ELEVATION / 5.3L / X31 OFF ROAD / BUCKET SEATS W CONSOLE",
+      "vin": "3GTUUCED2TG129408",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b01f73b85d64.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 60900.0,
       "price_currency": "CAD"
     },
     {
@@ -5192,14 +5226,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 2500HD Crew Cab Denali | 6.6L DURAMAX | RESERVE PKG | PWR STEPS | BLACK BADGES",
-      "vin": "1GT4UREY1TF124501",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0f5c942ba333.html",
+      "name": "2026 GMC Sierra 1500 Denali",
+      "vin": "1GTUUGE80TZ123634",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e43bdfca7d71.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra 2500HD",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 96395.0,
+      "price": 71995.0,
       "price_currency": "CAD"
     },
     {
@@ -5214,69 +5248,102 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 3500HD SLT / 6.6L DURAMAX / LEATHER SEATS / 5TH WHEEL PREP",
-      "vin": "1GT4UUEY3TF180975",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8475603aebc0.html",
+      "name": "2026 GMC Sierra 2500HD Crew Cab AT4 | 6.6L DURAMAX | PREM PLUS PKG | 5TH WHEEL PREP | 18S",
+      "vin": "1GT4UPEY1TF210279",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/01977c648676.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra 3500HD",
+      "model": "Sierra 2500HD",
       "condition": "used",
-      "price": 86800.0,
+      "price": 94995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Terrain DENALI / CONVENIENCE PKG 2 & 3 / TECH PKG / 1 OWNER NO ACCIDENTS",
-      "vin": "3GKALZEG2TL209841",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4284515e066c.html",
+      "name": "2026 GMC Sierra 2500HD Crew Cab AT4 | 6.6L DURAMAX | PREM PLUS PKG | 5TH WHEEL PREP | 18S",
+      "vin": "1GT4UPEY8TF209582",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ef76d69ddcd7.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Terrain",
+      "model": "Sierra 2500HD",
       "condition": "used",
-      "price": 43500.0,
+      "price": 95995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Terrain AWD Denali | 1.5L I4 TURBO | PANO ROOF | VENTED SEATS | 360 CAM | 19S",
-      "vin": "3GKALZEG8TL134823",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/96d6bbb149d5.html",
+      "name": "2026 Genesis GV70 2.5T Advanced",
+      "vin": "KMUMADTB4TU228208",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/23ccb1f9a1bb.html",
       "year": 2026,
-      "make": "GMC",
-      "model": "Terrain",
+      "make": "Genesis",
+      "model": "GV70",
       "condition": "used",
-      "price": 43295.0,
+      "price": 44987.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Terrain AT4 / SUNROOF / TECH PKG /ALL CONVENIENCE PKGS / 1 OWNER",
-      "vin": "3GKALYEG8TL229005",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/fad7ca562e56.html",
+      "name": "2026 Genesis GV70 2.5T ADVANCED TECH",
+      "vin": "KMUMADTBXTU230285",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/11058c5266b6.html",
       "year": 2026,
-      "make": "GMC",
-      "model": "Terrain",
+      "make": "Genesis",
+      "model": "GV70",
       "condition": "used",
-      "price": 41900.0,
+      "price": 47971.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Genesis GV70 2.5T Advanced",
+      "vin": "KMUMADTBXTU271001",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0c8c8a693193.html",
+      "year": 2026,
+      "make": "Genesis",
+      "model": "GV70",
+      "condition": "used",
+      "price": 42645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Genesis GV70 2.5T ADVANCED TECH",
+      "vin": "KMUMADTB8TU231709",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/175543f8eaaa.html",
+      "year": 2026,
+      "make": "Genesis",
+      "model": "GV70",
+      "condition": "used",
+      "price": 49348.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Genesis GV80 Coupe 3.5T e-SC",
+      "vin": "KMUJBESC1TU310137",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/04ed7fb0518c.html",
+      "year": 2026,
+      "make": "Genesis",
+      "model": "GV80",
+      "condition": "used",
+      "price": 88899.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Genesis GV80 3.5T Prestige Black",
       "vin": "KMUHCESC9TU339039",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0030c861e980.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/50358233220c.html",
       "year": 2026,
       "make": "Genesis",
       "model": "GV80",
       "condition": "used",
-      "price": 88211.0,
+      "price": 84230.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Kona SELC",
-      "vin": "KM8HCCAB3TU396476",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c3c4461eb2f3.html",
+      "name": "2026 Hyundai Elantra Hybrid Luxury",
+      "vin": "KMHLN4DJ1TU208339",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b9e95b7e0f73.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "Kona",
+      "model": "Elantra Hybrid",
       "condition": "used",
-      "price": 31888.0,
+      "price": 31360.0,
       "price_currency": "CAD"
     },
     {
@@ -5291,6 +5358,72 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0TU086472",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/43aa6757ae9e.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 58314.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA8TU067863",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1b9264828ecf.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 57078.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA5TU067741",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/661e9ecf3d8e.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 57394.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Ultimate Calligraphy",
+      "vin": "KM8RMESA2TU056111",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a0aad95b2a19.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 56772.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0TU083569",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/49d87dbf4dab.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 57003.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0TU083555",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6bdc2e8091ee.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 58856.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Hyundai Palisade PREFERRED | 8 PASS. | AWD V6 | CLEAN CARFAX",
       "vin": "KM8RGES21TU074907",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6f3cfaeab827.html",
@@ -5302,14 +5435,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Cherokee Limited | 1.6L I4 HYBRID | TECH PKG | ALPINE | NAV | HEATED SEATS + WHEEL",
-      "vin": "3C4PJMB28TT221757",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a630ce8f30db.html",
+      "name": "2026 Hyundai Palisade Ultimate Calligraphy",
+      "vin": "KM8RMES27TU126419",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8377009a9140.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "condition": "used",
+      "price": 55798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Cherokee Laredo",
+      "vin": "3C4PJMB20TT191427",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/771005f782e1.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Cherokee",
       "condition": "used",
-      "price": 45995.0,
+      "price": 39995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Cherokee Laredo",
+      "vin": "3C4PJMB21TT215959",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e2461e4a64f9.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -5357,6 +5512,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Jeep Grand Cherokee L Altitude | 3.6L V6 | SUNROOF | TRAILER TOW PKG | HEATED SEATS + WHEEL",
+      "vin": "1C4RJKAR9T8590668",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1c42373b4c9d.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "condition": "used",
+      "price": 62995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee L Altitude | 3.6L V6 | SUNROOF | TRAILER TOW PKG | HEATED SEATS + WHEEL",
+      "vin": "1C4RJKAR0T8590669",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/36d606f34202.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "condition": "used",
+      "price": 62995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Jeep Grand Cherokee L Limited Reserve | Demo Special",
       "vin": "1C4RJKAR4T8580209",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/67fc2ed64c95.html",
@@ -5364,6 +5541,72 @@
       "make": "Jeep",
       "model": "Grand Cherokee L",
       "condition": "used"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee Laredo X | 3.6L V6 | TRAILER TOW PKG | SUNROOF | HEATED SEATS + WHEEL | REMOTE START",
+      "vin": "1C4RJHAG1TC247593",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/daf657ba230d.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee Laredo X | 3.6L V6 | TRAILER TOW PKG | SUNROOF | HEATED SEATS + WHEEL | REMOTE START",
+      "vin": "1C4RJHAG7TC247596",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f5dcda5f582b.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee Laredo X | 3.6L V6 | SUNROOF | HEATED SEATS + WHEEL | STARTER",
+      "vin": "1C4RJHAG0TC252252",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5c24bddfcadc.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee Laredo X | 3.6L V6 | TRAILER TOW PKG | SUNROOF | HEATED SEATS + WHEEL | REMOTE START",
+      "vin": "1C4RJHAG0TC252249",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3e583d568288.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee Laredo X | 3.6L V6 | SUNROOF | HEATED SEATS + WHEEL | STARTER",
+      "vin": "1C4RJHAG7TC252250",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8e15ab95f934.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee Limited Reserve | 2.0L TURBO | PREM PACK | HUD | NIGHT VISION",
+      "vin": "1C4RJHAR8TC317236",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e2357ab418e6.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 65995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Jeep Grand Cherokee 85th Anniversary | Demo Special",
@@ -5375,6 +5618,17 @@
       "condition": "used"
     },
     {
+      "name": "2026 Jeep Wrangler Rubicon",
+      "vin": "1C4PJXFG3TW334825",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f0ee3f99a03e.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 63995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Kia Sportage LX | 2026 REFRESH! | AWD",
       "vin": "KNDPUCDF5T7427012",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c363b252de6c.html",
@@ -5383,6 +5637,17 @@
       "model": "Sportage",
       "condition": "used",
       "price": 32887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage LX",
+      "vin": "KNDPUCDF5T7425048",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/78d021724625.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -5397,28 +5662,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks S | AWD | BACK UP CAM | HEATED SEAT | CARPLAY |",
-      "vin": "3N8AP6BB5TL390266",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/76e6e0fe6aff.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 27998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks S | AWD | BACK UP CAM | HEATED SEAT | CARPLAY |",
-      "vin": "3N8AP6BB3TL395689",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/74dabb5e8a64.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 27998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Nissan Kicks SR",
       "vin": "3N8AP6DD8TL394164",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0f2363ea379f.html",
@@ -5428,14 +5671,201 @@
       "condition": "used"
     },
     {
-      "name": "2026 Nissan Rogue ROCK CREEK | LEATHER | 360 CAM | REMOTE START | CA",
-      "vin": "JN8BT3BB7TW375924",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ff210a0b617c.html",
+      "name": "2026 Nissan Kicks SR PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "3N8AP6DD4TL395635",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/62a9319c3d55.html",
       "year": 2026,
       "make": "Nissan",
-      "model": "Rogue",
+      "model": "Kicks",
       "condition": "used",
-      "price": 37498.0,
+      "price": 32598.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Kicks SR PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "3N8AP6DD8TL395671",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7793fb3f14bd.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 32598.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Kicks SR PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "3N8AP6DD6TL394115",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9f5f8b171027.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 32598.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Kicks SR PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "3N8AP6DD0TL392375",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/46e0cd580ff6.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 32598.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Kicks SR PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "3N8AP6DD7TL395497",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/939ae4e1a49e.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 31998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Nissan Kicks SR PREMIUM | AWD | LEATHER | MOONROOF | 360 CAM | REMOTE START |",
+      "vin": "3N8AP6DD5TL390413",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1d50f3005474.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 32598.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Rebel | 3.0L I6 TT | TRAILER BRAKE | ADAPTIVE CRUISE | REMOTE START",
+      "vin": "1C6SRFLP4TN276111",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/cbcfbe80b852.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 62395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Rebel | 3.0L I6 TT | LEVEL 2 | PANO ROOF | 124.9L TANK | TRAILER BRAKE",
+      "vin": "1C6SRFLP8TN273714",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3745412fc4da.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 76998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Rebel | 3.0L I6 TT | TECH GRP | ADV SAFETY GRP II | LEVEL 2 | TOW ASS. KIT",
+      "vin": "1C6SRFLPXTN178099",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6a36936cc828.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 ANTI-SPIN | TECH GRP | NIGHT | LEVEL 1 | SPORT HOOD",
+      "vin": "1C6SRFVT5TN339632",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/43a736d0cbb2.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 64995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 ANTI-SPIN | TECH GRP | NIGHT | LEVEL 1 | SPORT HOOD",
+      "vin": "1C6SRFVT0TN339635",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/e6b231ae0d70.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 66995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 | LEVEL 1 | PANO ROOF | TRAILER BRAKE | SPORT HOOD",
+      "vin": "1C6SRFVT2TN333917",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a4a6a1f5ee17.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 72995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport",
+      "vin": "1C6SRFVP7TN445146",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1e7c82e0633c.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 75995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 | LEVEL 1 | PANO ROOF | TRAILER BRAKE | SPORT HOOD",
+      "vin": "1C6SRFVT0TN346696",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f3931624dbde.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 64995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 | LEVEL 1 | PANO ROOF | TRAILER BRAKE | SPORT HOOD",
+      "vin": "1C6SRFVT2TN333822",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/7961deb755bd.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 70995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 ANTI-SPIN | TECH GRP | NIGHT | LEVEL 1 | SPORT HOOD",
+      "vin": "1C6SRFVT9TN339634",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c51f6e65f3c8.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 72995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 ANTI-SPIN | TECH GRP | NIGHT | LEVEL 1 | SPORT HOOD",
+      "vin": "1C6SRFVT7TN339633",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/14078f5fe308.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 64995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Sport | 5.7L HEMI | 3.92 ANTI-SPIN | TECH GRP | NIGHT | LEVEL 1 | SPORT HOOD",
+      "vin": "1C6SRFVT3TN339631",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/cd5bced2886a.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 72995.0,
       "price_currency": "CAD"
     },
     {
@@ -5599,6 +6029,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 RAM 1500 Limited Longhorn",
+      "vin": "1C6SRFHTXTN384514",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d51c43a8a3aa.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 94995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 RAM 3500 Limited | 6.7L CUMMINS HO | NIGHT ED | LEVEL 1 | SUNROOF | 5TH WHEEL | TOW TECH PLS GRP | AUTO LVL",
       "vin": "3C63R3SL8TG314174",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8b5fa79871ad.html",
@@ -5621,17 +6062,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 3500 Limited | Demo Special",
-      "vin": "3C63R3SL3TG251937",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a35ab23b7ecb.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 104995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 3500 Limited",
       "vin": "3C63RRRL0TG168443",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/69e9949e2220.html",
@@ -5643,25 +6073,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla Cross LE | HEATED SEATS | HEATED STEERING WHEEL",
-      "vin": "7MUCAABG2TV173018",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/08b87f48a292.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "condition": "used",
-      "price": 37885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota RAV4 LE HYBRID | AWD | BACK UP CAM | HEATED SEATS | CARPLAY |",
-      "vin": "2T36CRAV0TW047691",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/20b94f8da467.html",
+      "name": "2026 Toyota RAV4 ",
+      "vin": "2T36CRAV7TW047428",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/65608df74a3d.html",
       "year": 2026,
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 44729.0,
+      "price": 45887.0,
       "price_currency": "CAD"
     },
     {
@@ -5684,17 +6103,6 @@
       "model": "XC90",
       "condition": "used",
       "price": 55929.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 GMC Terrain AWD Denali | 1.5L TURBO I4 | BLACK PANO ROOF | 20S | VENTED SEATS | NAV",
-      "vin": "3GKALZEG6VL122138",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/85699cf921ec.html",
-      "year": 2027,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 48995.0,
       "price_currency": "CAD"
     }
   ]
