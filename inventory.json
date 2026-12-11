@@ -1,7 +1,7 @@
 {
   "dealership": "Country Hills Nissan",
-  "generated_at": "2026-12-10T00:42:07",
-  "vehicle_count": 558,
+  "generated_at": "2026-12-11T00:03:22",
+  "vehicle_count": 565,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -23,6 +23,15 @@
       "year": 2008,
       "make": "Dodge",
       "model": "Dakota SLT",
+      "condition": "used"
+    },
+    {
+      "name": "2009 Chevrolet Cobalt LS",
+      "vin": "1G1AR55H097220032",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d6d89ca165df.html",
+      "year": 2009,
+      "make": "Chevrolet",
+      "model": "Cobalt LS",
       "condition": "used"
     },
     {
@@ -259,7 +268,7 @@
     {
       "name": "2016 Ford Edge Titanium",
       "vin": "2FMPK4K96GBB07912",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f91f3af84a04.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/61af2a7a53a5.html",
       "year": 2016,
       "make": "Ford",
       "model": "Edge",
@@ -477,17 +486,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Chrysler Pacifica Touring-L Plus | 3.6L V6 | 8-PASS | UCONNECT THEATRE + STREAMING",
-      "vin": "2C4RC1EG0JR330111",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ba7d8c6c1736.html",
-      "year": 2018,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 19695.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Dodge Grand Caravan Passenger Van SE - Canada Value Package |  One Owner | Bluetooth",
       "vin": "2C4RDGBG2JR304193",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/701ddd9e9af8.html",
@@ -611,7 +609,7 @@
     {
       "name": "2018 Nissan Qashqai SL",
       "vin": "JN1BJ1CR1JW289252",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ebccb51fe866.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/54074dc77631.html",
       "year": 2018,
       "make": "Nissan",
       "model": "Qashqai",
@@ -1060,7 +1058,7 @@
     {
       "name": "2020 Hyundai Santa Fe Ultimate",
       "vin": "5NMS5CAAXLH149068",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1a1e6c7f2009.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a32006406acf.html",
       "year": 2020,
       "make": "Hyundai",
       "model": "Santa Fe",
@@ -1225,7 +1223,7 @@
     {
       "name": "2021 Audi Q3 Technik",
       "vin": "WA1FECF39M1039839",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/27910bd6ccd2.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c2b96ef3b635.html",
       "year": 2021,
       "make": "Audi",
       "model": "Q3",
@@ -1280,7 +1278,7 @@
     {
       "name": "2021 Chevrolet Silverado 1500 Custom",
       "vin": "1GCUYBEF7MZ363383",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/76a8b97a64bb.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/968e75e42325.html",
       "year": 2021,
       "make": "Chevrolet",
       "model": "Silverado 1500",
@@ -1456,7 +1454,7 @@
     {
       "name": "2021 Hyundai Palisade Ultimate Calligraphy",
       "vin": "KM8R5DHE1MU308577",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a2325d3e9aeb.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/da3b479291d3.html",
       "year": 2021,
       "make": "Hyundai",
       "model": "Palisade",
@@ -1489,7 +1487,7 @@
     {
       "name": "2021 Hyundai Tucson Essential",
       "vin": "KM8J23A45MU357993",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0d1cae6f9120.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/08523e7dbf3f.html",
       "year": 2021,
       "make": "Hyundai",
       "model": "Tucson",
@@ -1610,12 +1608,12 @@
     {
       "name": "2021 RAM 1500 Classic Crew Cab Warlock",
       "vin": "1C6RR7LT1MS511116",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/737254dcf4b7.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/eb608ead79d9.html",
       "year": 2021,
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 22646.0,
+      "price": 21935.0,
       "price_currency": "CAD"
     },
     {
@@ -1797,12 +1795,12 @@
     {
       "name": "2022 Hyundai Santa Fe Ultimate Calligraphy",
       "vin": "5NMS5DAL3NH382123",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1b5a2c111267.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/08ec66bfd7d3.html",
       "year": 2022,
       "make": "Hyundai",
       "model": "Santa Fe",
       "condition": "used",
-      "price": 24999.0,
+      "price": 24998.0,
       "price_currency": "CAD"
     },
     {
@@ -1949,6 +1947,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 RAM 1500 REBEL / LEVEL 2 PKG / BUCKET SEATS / 5.7L / 1 OWNER NO ACCIDENTS",
+      "vin": "1C6SRFLT8NN205834",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a91961f4b255.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 29800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 RAM 3500 BIG HORN / 6.7L DIESEL / NO ACCIDENTS",
+      "vin": "3C63R3DL7NG260589",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9e20778d5674.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 55900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Toyota 4Runner TRD Sport | 4.0L V6 | 7-PASS | SUNROOF | NAV | HEATED SEATS",
       "vin": "JTESU5JR3N5974732",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f9983ddc8cae.html",
@@ -1962,7 +1982,7 @@
     {
       "name": "2022 Toyota 4Runner ",
       "vin": "JTERU5JR4N6042547",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/ca5b7dbae06d.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a30d8694b7cd.html",
       "year": 2022,
       "make": "Toyota",
       "model": "4Runner",
@@ -2017,12 +2037,12 @@
     {
       "name": "2023 Buick Envision Avenir",
       "vin": "LRBFZSR4XPD014149",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/476582a31235.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4e3f58b78a03.html",
       "year": 2023,
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 30946.0,
+      "price": 30877.0,
       "price_currency": "CAD"
     },
     {
@@ -2356,7 +2376,7 @@
     {
       "name": "2023 Genesis GV70 3.5T Sport Plus",
       "vin": "KMUMCDTC0PU087372",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3cf9e76aca0f.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6439010261f9.html",
       "year": 2023,
       "make": "Genesis",
       "model": "GV70",
@@ -2367,12 +2387,12 @@
     {
       "name": "2023 Hyundai Elantra Hybrid Luxury",
       "vin": "KMHLN4AJ7PU078108",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/4481cc27a13a.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5adbbb26bfac.html",
       "year": 2023,
       "make": "Hyundai",
       "model": "Elantra Hybrid",
       "condition": "used",
-      "price": 19350.0,
+      "price": 18907.0,
       "price_currency": "CAD"
     },
     {
@@ -2450,6 +2470,17 @@
       "model": "Soul",
       "condition": "used",
       "price": 20888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Sportage X-Line Limited",
+      "vin": "KNDPXCAF0P7181813",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/042d3422cc5f.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 29888.0,
       "price_currency": "CAD"
     },
     {
@@ -2756,6 +2787,17 @@
       "model": "3500",
       "condition": "used",
       "price": 76495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 RAM 3500 BIG HORN / LEVEL B PKG / SPORT APPEARANCE PKG / 6.7L DIESEL",
+      "vin": "3C63R3DL7PG596651",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d0a928718d2e.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 53900.0,
       "price_currency": "CAD"
     },
     {
@@ -3670,6 +3712,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Nissan Pathfinder SL",
+      "vin": "5N1DR3CE1RC289736",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/28b3ddc7fb89.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used"
+    },
+    {
       "name": "2024 Nissan Rogue SL | AWD | MOONROOF | 360 CAM | REOMTE START |",
       "vin": "JN8BT3CB6RW173258",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/962668640581.html",
@@ -3791,6 +3842,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Subaru Forester",
+      "vin": "JF2SKEBC3RH407821",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/abe178903478.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used"
+    },
+    {
       "name": "2024 Toyota Corolla Hybrid LE",
       "vin": "JTDBCMFE6R3049970",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/12e49bfe4e35.html",
@@ -3890,12 +3950,12 @@
     {
       "name": "2025 Buick Envision Avenir",
       "vin": "LRBFZME42SD008033",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3c2264b9aeca.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c3807b9d6e9f.html",
       "year": 2025,
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 34524.0,
+      "price": 34174.0,
       "price_currency": "CAD"
     },
     {
@@ -4559,36 +4619,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Tucson Hybrid N-Line",
-      "vin": "KM8JCDD1XSU283732",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d1a98578267c.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "used",
-      "price": 31379.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Hyundai Tucson Hybrid Ultimate",
       "vin": "KM8JCDD17SU388664",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d73ca51e9a4b.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6f26e7aa731a.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "used",
-      "price": 39126.0,
+      "price": 37702.0,
       "price_currency": "CAD"
     },
     {
       "name": "2025 Hyundai Tucson Hybrid Ultimate",
       "vin": "KM8JCDD17SU373646",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2b8ce58d9375.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/93c2d2afd884.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "used",
       "price": 38688.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Tucson Hybrid N-Line",
+      "vin": "KM8JCDD1XSU283732",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b77aecd90bc4.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
+      "condition": "used",
+      "price": 31378.0,
       "price_currency": "CAD"
     },
     {
@@ -4702,7 +4762,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Grand Cherokee Altitude | DEMO SPECIAL",
+      "name": "2025 Jeep Grand Cherokee Altitude | Demo Special",
       "vin": "1C4RJHAG2S8800561",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/c0f7020d4181.html",
       "year": 2025,
@@ -4713,14 +4773,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Wrangler Sahara",
+      "name": "2025 Jeep Wrangler Sahara | 3.6L V6 | 8-SPEED AUTO | TECH GRP | SAFETY GRP | HARD TOP",
       "vin": "1C4PJXEG0SW594695",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/162000bf011c.html",
       "year": 2025,
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 59995.0,
+      "price": 50495.0,
       "price_currency": "CAD"
     },
     {
@@ -4731,7 +4791,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 63481.0,
+      "price": 59995.0,
       "price_currency": "CAD"
     },
     {
@@ -4742,7 +4802,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 58500.0,
+      "price": 52995.0,
       "price_currency": "CAD"
     },
     {
@@ -4865,6 +4925,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Nissan Sentra SV",
+      "vin": "3N1AB8CV1SY296002",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/9326a883959e.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Sentra",
+      "condition": "used"
+    },
+    {
       "name": "2025 Nissan Versa SV | FWD | CLOTH | BACK UP CAM | HEATED SEATS |",
       "vin": "3N1CN8EV6SL809013",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1f8de6d8aace.html",
@@ -4905,7 +4974,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 64995.0,
+      "price": 60729.0,
       "price_currency": "CAD"
     },
     {
@@ -4916,7 +4985,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 74995.0,
+      "price": 72995.0,
       "price_currency": "CAD"
     },
     {
@@ -4927,7 +4996,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 60995.0,
+      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
@@ -4944,7 +5013,7 @@
     {
       "name": "2025 Subaru Outback Onyx",
       "vin": "4S4BTDLC1S3149883",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/5c315fa3abe4.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/d0c999c55b8d.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Outback",
@@ -4988,12 +5057,12 @@
     {
       "name": "2026 Buick Envision Avenir",
       "vin": "LRBFZSR41TD031710",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/895d1f5ab962.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8e615d7314b5.html",
       "year": 2026,
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 44903.0,
+      "price": 44497.0,
       "price_currency": "CAD"
     },
     {
@@ -5026,7 +5095,7 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 32995.0,
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -5037,18 +5106,18 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 34888.0,
+      "price": 33450.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Equinox AWD LT",
+      "name": "2026 Chevrolet Equinox AWD LT | Heated Seats | Remote Start",
       "vin": "3GNAXPEG1TL131435",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/2cc5eb93fcec.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 33955.0,
+      "price": 32700.0,
       "price_currency": "CAD"
     },
     {
@@ -5107,14 +5176,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Traverse LT",
+      "name": "2026 Chevrolet Traverse LT | 2.5L I4 TURBO | CONV PKG | SAFETY PKG I | HEATED SEATS + WHEEL",
       "vin": "1GNEVGKS3TJ162189",
       "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0eda85e07ded.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Traverse",
       "condition": "used",
-      "price": 48995.0,
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -5200,7 +5269,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 62995.0,
+      "price": 59995.0,
       "price_currency": "CAD"
     },
     {
@@ -5211,7 +5280,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 62995.0,
+      "price": 59995.0,
       "price_currency": "CAD"
     },
     {
@@ -5222,7 +5291,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 73995.0,
+      "price": 73704.0,
       "price_currency": "CAD"
     },
     {
@@ -5294,23 +5363,23 @@
     {
       "name": "2026 Genesis GV70 2.5T Advanced",
       "vin": "KMUMADTBXTU271001",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/0c8c8a693193.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3053bf56ad86.html",
       "year": 2026,
       "make": "Genesis",
       "model": "GV70",
       "condition": "used",
-      "price": 42645.0,
+      "price": 41647.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Genesis GV70 2.5T ADVANCED TECH",
       "vin": "KMUMADTB8TU231709",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/175543f8eaaa.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6c5c3350ffb2.html",
       "year": 2026,
       "make": "Genesis",
       "model": "GV70",
       "condition": "used",
-      "price": 49348.0,
+      "price": 49347.0,
       "price_currency": "CAD"
     },
     {
@@ -5327,7 +5396,7 @@
     {
       "name": "2026 Genesis GV80 3.5T Prestige Black",
       "vin": "KMUHCESC9TU339039",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/50358233220c.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8d6e4351dc30.html",
       "year": 2026,
       "make": "Genesis",
       "model": "GV80",
@@ -5338,7 +5407,7 @@
     {
       "name": "2026 Hyundai Elantra Hybrid Luxury",
       "vin": "KMHLN4DJ1TU208339",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/b9e95b7e0f73.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/3fd506e0ed02.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra Hybrid",
@@ -5359,41 +5428,52 @@
     },
     {
       "name": "2026 Hyundai Palisade Hybrid Luxury",
-      "vin": "KM8RKESA0TU086472",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/43aa6757ae9e.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Palisade Hybrid",
-      "condition": "used",
-      "price": 58314.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Palisade Hybrid Luxury",
-      "vin": "KM8RKESA8TU067863",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1b9264828ecf.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Palisade Hybrid",
-      "condition": "used",
-      "price": 57078.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Palisade Hybrid Luxury",
       "vin": "KM8RKESA5TU067741",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/661e9ecf3d8e.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8582d83b0760.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Palisade Hybrid",
       "condition": "used",
-      "price": 57394.0,
+      "price": 57294.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0TU083555",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/726e51ac20e7.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 58756.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0TU083569",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/f2ac17e26c58.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 56903.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0TU086472",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/063a54cf549b.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "used",
+      "price": 58214.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Hyundai Palisade Hybrid Ultimate Calligraphy",
       "vin": "KM8RMESA2TU056111",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/a0aad95b2a19.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/720787c5ce13.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Palisade Hybrid",
@@ -5403,24 +5483,13 @@
     },
     {
       "name": "2026 Hyundai Palisade Hybrid Luxury",
-      "vin": "KM8RKESA0TU083569",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/49d87dbf4dab.html",
+      "vin": "KM8RKESA8TU067863",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/177b698757e5.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Palisade Hybrid",
       "condition": "used",
-      "price": 57003.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Palisade Hybrid Luxury",
-      "vin": "KM8RKESA0TU083555",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/6bdc2e8091ee.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Palisade Hybrid",
-      "condition": "used",
-      "price": 58856.0,
+      "price": 56978.0,
       "price_currency": "CAD"
     },
     {
@@ -5431,13 +5500,13 @@
       "make": "Hyundai",
       "model": "Palisade",
       "condition": "used",
-      "price": 54888.0,
+      "price": 50450.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Hyundai Palisade Ultimate Calligraphy",
       "vin": "KM8RMES27TU126419",
-      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/8377009a9140.html",
+      "url": "https://willyml1979-dotcom.github.io/country-hills-nissan-mirror/used/1e71ef57ca82.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Palisade",
